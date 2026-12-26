@@ -69,7 +69,7 @@ export const Bolum1: React.FC = () => {
 
       {/* kuyumcu */}
       <Sahne bas={r('Kuyumcudaki')} son={r('Bu yılın')} zemin="sari">
-        <FotoKutu dosya={`${V}/foto/kuyumcu.jpg`} ad="Kuyumcu vitrini" alt="Kapalıçarşı, İstanbul" p={yay(t, r('Kuyumcudaki') - 0.1, 0.7, 0.18)} t={t - r('Kuyumcudaki')} en={1300} boy={820} style={{left: 310, top: 120}} />
+        <FotoKutu dosya={`${V}/foto/kuyumcu.jpg`} ad="Kapalıçarşı" alt="İstanbul" p={yay(t, r('Kuyumcudaki') - 0.1, 0.7, 0.18)} t={t - r('Kuyumcudaki')} en={1300} boy={820} style={{left: 310, top: 120}} />
       </Sahne>
 
       {/* rekor */}

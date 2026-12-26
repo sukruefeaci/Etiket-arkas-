@@ -44,7 +44,7 @@ export const Bolum3: React.FC = () => {
       </Sahne>
 
       <Sahne bas={m('Kuyumcuda')} son={m('Yani çeyreği')} zemin="acik">
-        <FotoKutu dosya={`${V}/foto/kuyumcu.jpg`} ad="Kuyumcu" p={yay(t, m('Kuyumcuda') - 0.15, 0.7, 0.15) * (1 - yay(t, m('Biri size') - 0.2, 0.5))} t={t - m('Kuyumcuda')} en={1240} boy={780} style={{left: 340, top: 130}} />
+        <FotoKutu dosya={`${V}/foto/kuyumcu.jpg`} ad="Kapalıçarşı" alt="İstanbul" p={yay(t, m('Kuyumcuda') - 0.15, 0.7, 0.15) * (1 - yay(t, m('Biri size') - 0.2, 0.5))} t={t - m('Kuyumcuda')} en={1240} boy={780} style={{left: 340, top: 130}} />
         {[{x: 170, b: 'Size sattığı', v: '9.869', k: m('Biri size'), tip: 'koyu' as const}, {x: 1000, b: 'Sizden aldığı', v: '9.656', k: m('biri sizden'), tip: 'beyaz' as const}].map((o) => (
           <Kart key={o.b} x={o.x} y={170} en={750} boy={470} an={o.k} tip={o.tip} r={84}>
             <Yazi x={56} y={50} boy={56}>{o.b}</Yazi>

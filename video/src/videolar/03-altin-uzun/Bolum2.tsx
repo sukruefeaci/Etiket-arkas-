@@ -40,7 +40,7 @@ export const Bolum2: React.FC = () => {
 
       {/* kasa ve 321 ton */}
       <Sahne bas={d('Ülkeler')} son={d('Dünya Altın')}>
-        <FotoKutu dosya={`${V}/foto/kasa.jpg`} ad="Külçe altın" alt="Merkez bankaları kasada böyle tutuyor" p={yay(t, d('Ülkeler') - 0.15, 0.7, 0.18)} t={t - d('Ülkeler')} en={1300} boy={820} style={{left: 310, top: 120}} />
+        <FotoKutu dosya={`${V}/foto/kasa.jpg`} ad="Gerçek külçe altın" alt="Fransa Merkez Bankası" p={yay(t, d('Ülkeler') - 0.15, 0.7, 0.18)} t={t - d('Ülkeler')} en={1300} boy={820} style={{left: 310, top: 120}} />
       </Sahne>
       <Sahne bas={d('Dünya Altın')} son={d('Onlar sizin')}>
         <Uc en={1400} boy={1080} style={{left: 690, top: 0}} kamera={[Math.sin(0.6 + t * 0.05) * 17, 7, Math.cos(0.6 + t * 0.05) * 17]} hedef={[0, 0.2, 0]} nesneler={kalabalik} />
