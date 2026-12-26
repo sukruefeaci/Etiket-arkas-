@@ -47,5 +47,5 @@ Palet dışında renk kullanma.
 - `video/araclar/zamanla.mjs`: ses kaydını temizler, metne hizalar, `zaman.json` ve `altyazi.srt` üretir. Yazıya dökme için sesi ElevenLabs'e gönderir.
 - `video/araclar/efekt.py`: arayüz seslerini üretir. `kareler.mjs`: seçilen anların önizleme karesi.
 - `video/araclar/foto.py`: ticari kullanıma açık fotoğraf arar ve indirir (`video-fotografi` skill'i).
-- `marka/`: logo, YouTube bannerı, filigran, renk sayfası. Hepsi `node marka/uret.cjs` ile yeniden üretilir.
+- `marka/`: logo, YouTube bannerı, filigran, renk sayfası, logo animasyonu (Remotion `logo` ve sonu saydam açılan `logo-acilan`). Görseller `node marka/uret.cjs` ile yeniden üretilir.
 - Kurulum: `cd video && npm install`.

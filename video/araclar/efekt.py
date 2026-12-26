@@ -54,3 +54,28 @@ x = t(0.7)
 s = 0.8 * ton(587, x, 9)
 s[int(.09 * SR):] += ton(880, x[:len(x) - int(.09 * SR)], 7)
 yaz("art", s, 0.6)
+
+# Logo: etiket yapışır (0,2), köşe kalkar (0,62), yazı çıkar ve kısa bir ezgi çalar (0,95)
+s = np.zeros(int(SR * 2.8))
+
+
+def ekle(an, parca, duzey):
+    i = int(an * SR)
+    p = parca[:len(s) - i]
+    s[i:i + len(p)] += duzey * p
+
+
+def birim(p):
+    return p / np.abs(p).max()
+
+
+ekle(0.0, birim(hisirti(0.24, 300, 1800)), 0.22)
+x = t(0.4)
+ekle(0.2, np.sin(2 * np.pi * (62 * x + 3.2 * (1 - np.exp(-x * 30)))) * np.exp(-x * 13), 0.95)
+ekle(0.2, birim(hisirti(0.06, 1500, 900)), 0.3)
+ekle(0.6, birim(hisirti(0.26, 900, 5200)), 0.3)
+ekle(0.88, birim(hisirti(0.4, 400, 2400)), 0.16)
+x = t(1.8)
+for an, f in [(0.96, 523.25), (1.06, 659.25), (1.18, 783.99), (1.18, 392.0), (1.18, 1046.5)]:
+    ekle(an, (ton(f, x, 3.4) + 0.35 * ton(2 * f, x, 5) + 0.12 * ton(3.01 * f, x, 9)) * (1 - np.exp(-x * 400)), 0.2)
+yaz("logo", s, 0.7)
