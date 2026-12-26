@@ -10,7 +10,7 @@ export const Sayac: React.FC<{ilk: string; son: string; p: number; boy: number; 
         if (!/\d/.test(h)) return <span key={i} style={{color: renkler?.[i]}}>{h}</span>;
         const konum = ara(p, Number(ilk[i]), Number(h));
         return (
-          <span key={i} style={{display: 'inline-block', height: boy, overflow: 'hidden', color: renkler?.[i]}}>
+          <span key={i} style={{display: 'inline-block', height: boy, overflow: 'hidden', maskImage: 'linear-gradient(transparent, #000 9%, #000 91%, transparent)', color: renkler?.[i]}}>
             <span style={{display: 'block', transform: `translateY(${-konum * boy}px)`}}>
               {Array.from({length: 10}, (_, r) => <span key={r} style={{display: 'block', height: boy}}>{r}</span>)}
             </span>

@@ -58,11 +58,11 @@ if (tahmin) {
   let t = 0.4;
   let onceki = kelimeler[0];
   for (const w of kelimeler) {
-    if (w.sahne !== onceki.sahne) t += 0.5;
+    if (w.sahne !== onceki.sahne) t += 0.35;
     w.b = t;
-    t += 0.1 + 0.125 * (w.k.match(/[aeıioöuüâîû]/gi)?.length ?? 1);
+    t += 0.09 + 0.114 * (w.k.match(/[aeıioöuüâîû]/gi)?.length ?? 1);
     w.s = t;
-    if (/[.?!]$/.test(w.k)) t += 0.35;
+    if (/[.?!]$/.test(w.k)) t += 0.3;
     else if (/,$/.test(w.k)) t += 0.15;
     onceki = w;
   }
