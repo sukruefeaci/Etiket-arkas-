@@ -5,7 +5,7 @@ Türkçe finans YouTube kanalı. Etiketin ardındaki parayı basit dille anlatı
 ## Kim ne yapıyor
 
 - Konu ve onay: kullanıcı.
-- Konuşma metni: Claude (`turkce-metin` skill'i).
+- Konuşma metni: Claude (`turkce-metin` skill'i). Bir finansçı izleyiciye anlatıyor gibi, basit dille, "siz" diye.
 - Seslendirme: kullanıcı. Yapay ses üretme.
 - Motion graphic video: Claude, Remotion ile.
 

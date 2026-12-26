@@ -9,7 +9,9 @@ Yöntem `blader/humanizer` skill'inden (`../humanizer/SKILL.md`), kurallar Türk
 
 ## Ses
 
-- "Sen" diye konuş. Kısa cümle kur, ama hepsi aynı boyda olmasın.
+- Anlatıcı, izleyiciye konuşan bir finansçı. Karşısında oturan birine anlatır gibi "siz" diye seslenir: "size şunu göstereyim", "siz faize bakın". Haber bülteni ya da slogan dili kullanma.
+- Bilen ama kibirli olmayan bir ton: önce sorunun cevabı, sonra sebebi, sonra izleyicinin neye bakacağı. Bilmediğini açıkça söyler.
+- Kısa cümle kur, ama hepsi aynı boyda olmasın. Cümleler birbirine bağlansın ("ama", "bunun arkasında", "o yüzden").
 - Terimi önce günlük dille anlat, adını sonra ver ya da hiç verme.
 - Soyut cümle yerine market, kira, maaş, fatura gibi tanıdık bir an kullan.
 - Konuşma dilindeki devrik cümle, "yani", "tabii", "bu arada" serbest. Her cümleye serpme.

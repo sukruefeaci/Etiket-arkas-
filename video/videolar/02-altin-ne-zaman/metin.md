@@ -4,15 +4,15 @@
 
 ## soru
 Altın ne zaman yükselecek?
-Kesin tarih veren sallıyor.
+Size tarih veremem, veren de sallıyor.
 
 ## dusus
-Ocakta rekor kırdı, sonra aşağı yukarı üçte birini geri verdi.
+Bakın, ocakta rekor kırdı, sonra yaklaşık üçte birini geri verdi.
 
 ## faiz
-Baş şüpheli, Amerika'daki faiz.
-Faiz artınca, faiz getirmeyen altın gözden düşüyor.
+Bunun arkasında en çok Amerika'daki faiz var.
+Faiz yükselince, yatırımcı altından faize kayıyor.
 
 ## isaret
-Takvimi bırak, faizi izle.
-Faiz inmeye başlarsa, altının eli güçlenir.
+Siz takvime değil, faize bakın.
+İnmeye başlarsa, altının önü açılabilir.

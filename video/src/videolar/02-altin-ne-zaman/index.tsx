@@ -10,16 +10,15 @@ import veri from '../../../videolar/02-altin-ne-zaman/zaman.json';
 export const zaman = veri as Zaman;
 const an = isaretci(zaman);
 const A = {
-  tarih: an('soru', 'Kesin'),
+  tarih: an('soru', 'Size'),
   salla: an('soru', 'sallıyor'),
-  rekor: an('dusus', 'Ocakta'),
+  rekor: an('dusus', 'Bakın'),
   dus: an('dusus', 'üçte'),
-  faiz: an('faiz', 'Baş'),
-  artinca: an('faiz', 'artınca'),
-  altinDus: an('faiz', 'gözden'),
-  birak: an('isaret', 'Takvimi'),
-  izle: an('isaret', 'faizi izle'),
-  in: an('isaret', 'inmeye'),
+  faiz: an('faiz', 'Bunun'),
+  artinca: an('faiz', 'yükselince'),
+  altinDus: an('faiz', 'altından'),
+  izle: an('isaret', 'faize bakın'),
+  in: an('isaret', 'İnmeye'),
   guclen: an('isaret', 'altının'),
 };
 
