@@ -1,0 +1,4 @@
+node_modules/
+video/cikti/
+.DS_Store
+__pycache__/

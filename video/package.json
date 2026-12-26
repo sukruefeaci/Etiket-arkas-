@@ -1,0 +1,24 @@
+{
+  "name": "etiketin-arkasi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "tip": "tsc --noEmit",
+    "zamanla": "node araclar/zamanla.mjs",
+    "efekt": "python3 araclar/efekt.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/media": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^5.9.3"
+  }
+}
