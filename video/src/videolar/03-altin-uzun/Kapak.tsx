@@ -30,7 +30,7 @@ export const KapakA: React.FC = () => (
 /** B: raf etiketinde rekordan bugüne düşüş */
 export const KapakB: React.FC = () => (
   <AbsoluteFill style={{background: `radial-gradient(1000px 1000px at 82% 50%, #5A4A08, ${renk.murekkep} 78%)`, fontFamily: yazi, color: renk.murekkep, overflow: 'hidden'}}>
-    <div style={{position: 'absolute', left: 80, top: 50, fontSize: 250, color: renk.sari, fontWeight: 860, letterSpacing: '-0.045em', lineHeight: 1, whiteSpace: 'nowrap'}}>Çıkar mı?</div>
+    <div style={{position: 'absolute', left: 80, top: 50, fontSize: 250, color: renk.sari, fontWeight: 860, letterSpacing: '-0.015em', lineHeight: 1, whiteSpace: 'nowrap'}}>Çıkar mı?</div>
     <Etiket en={1080} boy={620} kat={125} r={90} dolgu={renk.kart} ters={renk.cizgi} style={{left: 80, top: 385, transform: 'rotate(-3deg)'}}>
       <div style={{height: 170, background: renk.sari, borderRadius: '90px 90px 0 0', color: renk.murekkep, fontSize: 118, fontWeight: 800, letterSpacing: '-0.03em', lineHeight: '166px', paddingLeft: 80}}>Altın</div>
       <div style={{position: 'absolute', left: 66, top: 200, fontSize: 312, fontWeight: 860, letterSpacing: '-0.03em', lineHeight: 1.12, color: renk.kirmizi, whiteSpace: 'nowrap'}}>−%35</div>
