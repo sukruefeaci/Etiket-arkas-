@@ -153,6 +153,7 @@ const Gecmis: React.FC = () => {
   return (
     <>
       <Yazi x={130} y={70} boy={56}>1 ons altın, dolar</Yazi>
+      <div style={{position: 'absolute', left: 0, width: 1920, top: 300, display: 'flex', justifyContent: 'center', fontWeight: 790, letterSpacing: '-0.05em', color: renk.sari, opacity: 1 - yay(t, s('altın yine') - 0.2, 0.5), transform: `scale(${1 + yay(t, s('altın yine') - 0.2, 0.5) * 0.15})`}}><Sayac ilk="2026" son="2011" p={yay(t, s('bir de'), 2.4)} boy={400} /></div>
       <svg viewBox="0 0 1920 1080" style={{position: 'absolute', inset: 0}}>
         <path d="M200 860H1800" stroke={renk.gri} strokeWidth="3" />
         <path d={`M${yil(a[0])} ${Y(1921)}H1800`} stroke={renk.kart} strokeWidth="5" strokeDasharray="4 20" strokeLinecap="round" opacity={yay(t, s('O rekoru'), 0.6) * 0.7} />

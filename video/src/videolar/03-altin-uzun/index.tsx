@@ -12,7 +12,7 @@ export {zaman};
 const e = (sahne: string, ad: Efekt['ad'], duzey: number, ...sozler: string[]): Efekt[] => sozler.map((k) => ({an: an(sahne, k) - 0.1, ad, duzey}));
 
 // Efektler söze bağlı ve kısık; asıl olan anlatım
-const efektler: Efekt[] = [
+export const efektler: Efekt[] = [
   ...[0.2, 0.37, 0.53, 0.68, 0.82, 0.95].map((a): Efekt => ({an: a, ad: 'pop', duzey: 0.12})),
   ...e('soru', 'gec', 0.16, 'Ama şunu', 'Sonda da'), ...e('soru', 'pop', 0.2, 'sallıyor', 'yükseltip', 'düşürdüğünü'), ...e('soru', 'cevir', 0.3, 'unutulan'),
   ...e('rekor', 'gec', 0.16, 'Önce', 'Kuyumcudaki', 'Bu yılın', 'O günleri', 'Sonra ocağın', 'Yükselişi', 'Bugün'), ...e('rekor', 'para', 0.2, 'Dünyada altının', 'ocak ayında', 'üçte birinden'), ...e('rekor', 'pop', 0.2, 'Tarihinde', 'Amerika Merkez', 'zarara'), ...e('rekor', 'cevir', 0.25, 'tek günde'),

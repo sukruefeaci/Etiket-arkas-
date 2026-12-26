@@ -77,6 +77,7 @@ export const Bolum2: React.FC = () => {
 
       {/* bize gelelim */}
       <Sahne bas={g('Şimdi')} son={g('Gram altının')} zemin="sari">
+        <FotoKutu dosya={`${V}/foto/kuyumcu.jpg`} ad="Kapalıçarşı" alt="İstanbul" p={yay(t, g('Şimdi') - 0.25, 0.6, 0.15) * (1 - yay(t, g('ons') - 0.35, 0.45))} t={t - g('Şimdi')} en={1240} boy={780} style={{left: 340, top: 130}} />
         <Uc en={1920} boy={820} style={{left: 0, top: 60}} kamera={[0, 1.6, 9]} hedef={[0, 0, 0]} nesneler={[
           {tip: 'kulce', x: -3.1, y: ara(yay(t, g('ons'), 0.6, 0.2), -6, -0.2) - yay(t, g('almıyoruz'), 0.7) * 6, ry: 0.7 + t * 0.4, o: 1.1},
           {tip: 'kulce', x: 0, y: ara(yay(t, g('gram alıyoruz'), 0.6, 0.25), -6, 0), ry: t * 0.7, o: 0.5},
@@ -195,7 +196,7 @@ export const Bolum2: React.FC = () => {
       <Sahne bas={i_('Üçüncüsü')} son={i_('Bir de')} zemin="sari" yon="alt">
         <Rozet x={960} y={70} an={i_('merkez bankalarının')} bg={renk.murekkep} c={renk.sari} boy={56}>3. Merkez bankası alımları</Rozet>
         {(() => { const az = yay(t, i_('zayıflamış') - 0.9, 1.1); return <>
-          <Uc en={1920} boy={620} style={{left: 0, top: 120, transform: `translateY(${az * 55}px) rotate(${az * 7}deg)`}} kamera={[0, 1.6, 8]} nesneler={[{tip: 'kulce', ry: Math.PI / 2 + Math.sin(t) * 0.08, y: -0.75, o: 1.9}]} />
+          <Uc en={1920} boy={620} style={{left: 0, top: 120, transform: `translateY(${az * 55}px) rotate(${az * 7}deg)`}} kamera={[0, 1.6, 8]} nesneler={[{tip: 'kulce', ry: Math.PI / 2 - 0.42 + Math.sin(t) * 0.08, y: -0.75, o: 1.9}]} />
           {[560, 860, 1160].map((x, k) => <div key={x} style={{position: 'absolute', left: x, top: 640 + (k === 2 ? az * 150 : az * (k ? 50 : 14)), width: 200, height: 460, background: k === 2 ? renk.kirmizi : renk.murekkep, borderRadius: '40px 40px 0 0', transform: `translateY(${(1 - yay(t, i_('Üçüncüsü') + k * 0.15, 0.7, 0.1)) * 500}px)`, display: 'flex', justifyContent: 'center', paddingTop: 50, boxSizing: 'border-box'}}><Cizim ad="banka" boy={110} c={renk.kart} /></div>)}
         </>; })()}
       </Sahne>
