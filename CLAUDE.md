@@ -12,7 +12,7 @@ Türkçe finans YouTube kanalı. Etiketin ardındaki parayı basit dille anlatı
 ## Sıra
 
 1. Konu seçilir.
-2. Metin yazılır, kullanıcı onaylar.
+2. Konu araştırılır (`finans-konusu` skill'i), metin yazılır, kullanıcı onaylar.
 3. Kullanıcı sesi kaydedip gönderir.
 4. Ancak ondan sonra video yapılır. **Kullanıcı istemeden video kodlama ve render başlatma.**
 

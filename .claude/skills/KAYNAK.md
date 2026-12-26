@@ -5,3 +5,4 @@ Dışarıdan alınan skill'ler (26 Aralık 2026):
 - `remotion-best-practices`: github.com/remotion-dev/skills
 
 `turkce-metin` bu kanal için yazıldı.
+`finans-konusu` da bu kanal için yazıldı. Dayandığı finans skill'leri (`commodities`, `currencies-and-fx`, `fixed-income-sovereign`, `real-assets`, `lending`, `debt-management`, `savings-goals`, `emergency-fund`, `time-value-of-money`, `finance-psychology`): github.com/joellewis/finance_skills (MIT)
