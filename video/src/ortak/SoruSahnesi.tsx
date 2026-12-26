@@ -1,9 +1,9 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
-import {ara, sinirla, useSaniye, yay} from '../../ortak/hareket';
-import {Telefon, TELEFON} from '../../ortak/Telefon';
-import {kose, renk} from '../../ortak/tema';
-import {A} from './an';
+import {ara, sinirla, useSaniye, yay} from './hareket';
+import {Telefon, TELEFON} from './Telefon';
+import {kose, renk} from './tema';
+
 
 const SORU = 'Altın ne zaman yükselecek?';
 const TUSLAR = ['qwertyuıopğü', 'asdfghjklşi', 'zxcvbnmöç'];
@@ -20,7 +20,7 @@ const KARTLAR = [
   {soru: 'Geç mi kaldım?', cevap: 'Yarın sabah!', x: 1310, y: 670, r: 5},
 ];
 
-export const Soru: React.FC = () => {
+export const SoruSahnesi: React.FC<{A: {tarih: number; salla: number; rekor: number}}> = ({A}) => {
   const t = useSaniye();
   const gir = yay(t, -0.3, 1, 0.1);
   const harf = Math.floor(sinirla((t - 0.25) / 1.3) * SORU.length);

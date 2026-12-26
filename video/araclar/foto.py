@@ -1,6 +1,7 @@
 """Wikimedia Commons'ta ticari kullanıma açık fotoğraf arar ve indirir.
 
   python3 araclar/foto.py ara "Eccles Building Federal Reserve"
+  python3 araclar/foto.py kategori "Treasury Building (Washington, D.C.)"
   python3 araclar/foto.py indir "File:....jpg" <video> <ad>
 
 İndirilen fotoğraf public/<video>/foto/<ad>.jpg olur, lisans ve sahibi
@@ -39,7 +40,10 @@ def getir(url):
 def sorgu(**p):
     p |= {"action": "query", "format": "json", "prop": "imageinfo",
           "iiprop": "url|size|mime|extmetadata", "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|ImageDescription"}
-    sayfalar = json.loads(getir(API + "?" + urllib.parse.urlencode(p))).get("query", {}).get("pages", {})
+    yanit = json.loads(getir(API + "?" + urllib.parse.urlencode(p)))
+    if "error" in yanit:
+        sys.exit(f"Site hata verdi: {yanit['error'].get('code')} {yanit['error'].get('info', '')[:200]}")
+    sayfalar = yanit.get("query", {}).get("pages", {})
     for s in sorted(sayfalar.values(), key=lambda s: s.get("index", 0)):
         if "imageinfo" not in s:
             continue
@@ -52,10 +56,19 @@ def sorgu(**p):
                "uygun": bool(SERBEST.match(lisans) or ATIF.match(lisans)), "atif_gerekli": not SERBEST.match(lisans)}
 
 
-def ara(soz):
-    for f in sorgu(generator="search", gsrsearch=f"{soz} filetype:bitmap", gsrnamespace=6, gsrlimit=40):
+def yaz(sonuclar):
+    for f in sonuclar:
         if f["uygun"] and f["en"] >= 1200:
             print(f"{f['dosya']}\n   {f['en']}x{f['boy']}  {f['lisans']}  {f['sahip'][:60]}\n   {f['aciklama']}")
+
+
+def ara(soz):
+    yaz(sorgu(generator="search", gsrsearch=f"{soz} filetype:bitmap", gsrnamespace=6, gsrlimit=40))
+
+
+def kategori(ad):
+    """Arama meşgulken: Commons kategorisindeki dosyaları listeler."""
+    yaz(sorgu(generator="categorymembers", gcmtitle=f"Category:{ad}", gcmtype="file", gcmlimit=60))
 
 
 def indir(dosya, video, ad):
@@ -74,4 +87,4 @@ def indir(dosya, video, ad):
 
 
 if __name__ == "__main__":
-    {"ara": ara, "indir": indir}[sys.argv[1]](*sys.argv[2:])
+    {"ara": ara, "kategori": kategori, "indir": indir}[sys.argv[1]](*sys.argv[2:])

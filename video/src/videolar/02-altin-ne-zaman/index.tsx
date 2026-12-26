@@ -8,7 +8,7 @@ import {A, zaman} from './an';
 import {Dusus} from './Dusus';
 import {Faiz} from './Faiz';
 import {Isaret} from './Isaret';
-import {Soru} from './Soru';
+import {SoruSahnesi} from '../../ortak/SoruSahnesi';
 
 export {zaman};
 
@@ -44,7 +44,7 @@ export const AltinNeZaman: React.FC = () => {
   return (
     <AbsoluteFill style={{fontFamily: yazi, fontOpticalSizing: 'auto', color: renk.murekkep}}>
       <Zemin t={t} />
-      {t < A.rekor + 0.6 ? <Soru /> : null}
+      {t < A.rekor + 0.6 ? <SoruSahnesi A={A} /> : null}
       {t > A.rekor - 0.5 && t < A.faiz + 0.6 ? <Dusus /> : null}
       {t > A.faiz - 0.3 && t < A.siz + 0.6 ? <Faiz /> : null}
       {t > A.siz - 0.3 ? <Isaret /> : null}

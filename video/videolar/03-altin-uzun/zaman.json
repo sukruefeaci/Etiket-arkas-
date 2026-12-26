@@ -1,0 +1,5106 @@
+{
+ "ses": "03-altin-uzun/ses.m4a",
+ "sure": 372.8,
+ "kelimeler": [
+  {
+   "k": "Altın",
+   "sahne": "soru",
+   "b": 0.12,
+   "s": 0.4
+  },
+  {
+   "k": "ne",
+   "sahne": "soru",
+   "b": 0.42,
+   "s": 0.52
+  },
+  {
+   "k": "zaman",
+   "sahne": "soru",
+   "b": 0.56,
+   "s": 0.8
+  },
+  {
+   "k": "yükselecek?",
+   "sahne": "soru",
+   "b": 0.84,
+   "s": 1.46
+  },
+  {
+   "k": "Bu",
+   "sahne": "soru",
+   "b": 2.28,
+   "s": 2.36
+  },
+  {
+   "k": "soruya",
+   "sahne": "soru",
+   "b": 2.44,
+   "s": 2.82
+  },
+  {
+   "k": "size",
+   "sahne": "soru",
+   "b": 2.9,
+   "s": 3.12
+  },
+  {
+   "k": "tarih",
+   "sahne": "soru",
+   "b": 3.18,
+   "s": 3.48
+  },
+  {
+   "k": "veremem.",
+   "sahne": "soru",
+   "b": 3.52,
+   "s": 3.94
+  },
+  {
+   "k": "Veren",
+   "sahne": "soru",
+   "b": 4.3,
+   "s": 4.54
+  },
+  {
+   "k": "de",
+   "sahne": "soru",
+   "b": 4.58,
+   "s": 4.68
+  },
+  {
+   "k": "sallıyor.",
+   "sahne": "soru",
+   "b": 4.74,
+   "s": 5.22
+  },
+  {
+   "k": "Ama",
+   "sahne": "soru",
+   "b": 5.88,
+   "s": 6.02
+  },
+  {
+   "k": "şunu",
+   "sahne": "soru",
+   "b": 6.08,
+   "s": 6.24
+  },
+  {
+   "k": "yapabilirim:",
+   "sahne": "soru",
+   "b": 6.28,
+   "s": 6.84
+  },
+  {
+   "k": "Altını",
+   "sahne": "soru",
+   "b": 7.58,
+   "s": 7.88
+  },
+  {
+   "k": "neyin",
+   "sahne": "soru",
+   "b": 7.94,
+   "s": 8.16
+  },
+  {
+   "k": "yükseltip",
+   "sahne": "soru",
+   "b": 8.22,
+   "s": 8.88
+  },
+  {
+   "k": "neyin",
+   "sahne": "soru",
+   "b": 8.94,
+   "s": 9.16
+  },
+  {
+   "k": "düşürdüğünü",
+   "sahne": "soru",
+   "b": 9.22,
+   "s": 9.74
+  },
+  {
+   "k": "anlatırım,",
+   "sahne": "soru",
+   "b": 9.78,
+   "s": 10.2
+  },
+  {
+   "k": "siz",
+   "sahne": "soru",
+   "b": 10.78,
+   "s": 10.9
+  },
+  {
+   "k": "de",
+   "sahne": "soru",
+   "b": 10.92,
+   "s": 11
+  },
+  {
+   "k": "haberlere",
+   "sahne": "soru",
+   "b": 11.04,
+   "s": 11.48
+  },
+  {
+   "k": "bakınca",
+   "sahne": "soru",
+   "b": 11.5,
+   "s": 11.9
+  },
+  {
+   "k": "ne",
+   "sahne": "soru",
+   "b": 11.94,
+   "s": 12.06
+  },
+  {
+   "k": "olduğunu",
+   "sahne": "soru",
+   "b": 12.12,
+   "s": 12.38
+  },
+  {
+   "k": "kendiniz",
+   "sahne": "soru",
+   "b": 12.44,
+   "s": 12.8
+  },
+  {
+   "k": "görürsünüz.",
+   "sahne": "soru",
+   "b": 12.86,
+   "s": 13.4
+  },
+  {
+   "k": "Sonda",
+   "sahne": "soru",
+   "b": 14.14,
+   "s": 14.46
+  },
+  {
+   "k": "da",
+   "sahne": "soru",
+   "b": 14.52,
+   "s": 14.74
+  },
+  {
+   "k": "altın",
+   "sahne": "soru",
+   "b": 14.86,
+   "s": 15.1
+  },
+  {
+   "k": "alırken",
+   "sahne": "soru",
+   "b": 15.16,
+   "s": 15.74
+  },
+  {
+   "k": "kolay",
+   "sahne": "soru",
+   "b": 15.82,
+   "s": 16.079
+  },
+  {
+   "k": "unutulan",
+   "sahne": "soru",
+   "b": 16.12,
+   "s": 16.5
+  },
+  {
+   "k": "bir",
+   "sahne": "soru",
+   "b": 16.54,
+   "s": 16.62
+  },
+  {
+   "k": "masrafı",
+   "sahne": "soru",
+   "b": 16.68,
+   "s": 17.04
+  },
+  {
+   "k": "göstereceğim.",
+   "sahne": "soru",
+   "b": 17.08,
+   "s": 17.68
+  },
+  {
+   "k": "Önce",
+   "sahne": "rekor",
+   "b": 18.82,
+   "s": 19
+  },
+  {
+   "k": "nerede",
+   "sahne": "rekor",
+   "b": 19.04,
+   "s": 19.28
+  },
+  {
+   "k": "olduğumuza",
+   "sahne": "rekor",
+   "b": 19.34,
+   "s": 19.7
+  },
+  {
+   "k": "bakalım.",
+   "sahne": "rekor",
+   "b": 19.74,
+   "s": 20.16
+  },
+  {
+   "k": "Dünyada",
+   "sahne": "rekor",
+   "b": 20.8,
+   "s": 21.2
+  },
+  {
+   "k": "altının",
+   "sahne": "rekor",
+   "b": 21.3,
+   "s": 21.7
+  },
+  {
+   "k": "fiyatı",
+   "sahne": "rekor",
+   "b": 21.76,
+   "s": 22.42
+  },
+  {
+   "k": "ons",
+   "sahne": "rekor",
+   "b": 22.54,
+   "s": 22.74
+  },
+  {
+   "k": "üzerinden",
+   "sahne": "rekor",
+   "b": 22.82,
+   "s": 23.28
+  },
+  {
+   "k": "konuşuluyor.",
+   "sahne": "rekor",
+   "b": 23.34,
+   "s": 23.9
+  },
+  {
+   "k": "Bir",
+   "sahne": "rekor",
+   "b": 24.42,
+   "s": 24.56
+  },
+  {
+   "k": "ons,",
+   "sahne": "rekor",
+   "b": 24.66,
+   "s": 25.08
+  },
+  {
+   "k": "aşağı",
+   "sahne": "rekor",
+   "b": 25.2,
+   "s": 25.46
+  },
+  {
+   "k": "yukarı",
+   "sahne": "rekor",
+   "b": 25.5,
+   "s": 25.78
+  },
+  {
+   "k": "otuz",
+   "sahne": "rekor",
+   "b": 26.12,
+   "s": 26.22
+  },
+  {
+   "k": "bir",
+   "sahne": "rekor",
+   "b": 26.22,
+   "s": 26.32
+  },
+  {
+   "k": "gram.",
+   "sahne": "rekor",
+   "b": 26.38,
+   "s": 26.68
+  },
+  {
+   "k": "Kuyumcudaki",
+   "sahne": "rekor",
+   "b": 27.32,
+   "s": 27.86
+  },
+  {
+   "k": "fiyat",
+   "sahne": "rekor",
+   "b": 27.92,
+   "s": 28.18
+  },
+  {
+   "k": "da",
+   "sahne": "rekor",
+   "b": 28.24,
+   "s": 28.42
+  },
+  {
+   "k": "oradan",
+   "sahne": "rekor",
+   "b": 28.52,
+   "s": 28.8
+  },
+  {
+   "k": "başlıyor.",
+   "sahne": "rekor",
+   "b": 28.84,
+   "s": 29.32
+  },
+  {
+   "k": "Bu",
+   "sahne": "rekor",
+   "b": 30.12,
+   "s": 30.2
+  },
+  {
+   "k": "yılın",
+   "sahne": "rekor",
+   "b": 30.26,
+   "s": 30.52
+  },
+  {
+   "k": "ocak",
+   "sahne": "rekor",
+   "b": 30.62,
+   "s": 30.86
+  },
+  {
+   "k": "ayında",
+   "sahne": "rekor",
+   "b": 30.94,
+   "s": 31.32
+  },
+  {
+   "k": "bir",
+   "sahne": "rekor",
+   "b": 31.38,
+   "s": 31.54
+  },
+  {
+   "k": "ons",
+   "sahne": "rekor",
+   "b": 31.64,
+   "s": 31.88
+  },
+  {
+   "k": "altın",
+   "sahne": "rekor",
+   "b": 31.98,
+   "s": 32.7
+  },
+  {
+   "k": "beş",
+   "sahne": "rekor",
+   "b": 32.98,
+   "s": 33.14
+  },
+  {
+   "k": "bin",
+   "sahne": "rekor",
+   "b": 33.14,
+   "s": 33.3
+  },
+  {
+   "k": "altı",
+   "sahne": "rekor",
+   "b": 33.3,
+   "s": 33.46
+  },
+  {
+   "k": "yüz",
+   "sahne": "rekor",
+   "b": 33.46,
+   "s": 33.62
+  },
+  {
+   "k": "dolara",
+   "sahne": "rekor",
+   "b": 33.66,
+   "s": 33.92
+  },
+  {
+   "k": "dayandı.",
+   "sahne": "rekor",
+   "b": 33.98,
+   "s": 34.44
+  },
+  {
+   "k": "Tarihinde",
+   "sahne": "rekor",
+   "b": 34.92,
+   "s": 35.34
+  },
+  {
+   "k": "o",
+   "sahne": "rekor",
+   "b": 35.38,
+   "s": 35.42
+  },
+  {
+   "k": "kadar",
+   "sahne": "rekor",
+   "b": 35.46,
+   "s": 35.7
+  },
+  {
+   "k": "pahalı",
+   "sahne": "rekor",
+   "b": 35.76,
+   "s": 36.02
+  },
+  {
+   "k": "olmamıştı.",
+   "sahne": "rekor",
+   "b": 36.08,
+   "s": 36.56
+  },
+  {
+   "k": "O",
+   "sahne": "rekor",
+   "b": 37.08,
+   "s": 37.12
+  },
+  {
+   "k": "günleri",
+   "sahne": "rekor",
+   "b": 37.18,
+   "s": 37.44
+  },
+  {
+   "k": "hatırlarsınız,",
+   "sahne": "rekor",
+   "b": 37.48,
+   "s": 38.14
+  },
+  {
+   "k": "herkes",
+   "sahne": "rekor",
+   "b": 38.64,
+   "s": 39
+  },
+  {
+   "k": "altın",
+   "sahne": "rekor",
+   "b": 39.08,
+   "s": 39.32
+  },
+  {
+   "k": "konuşuyordu.",
+   "sahne": "rekor",
+   "b": 39.38,
+   "s": 39.94
+  },
+  {
+   "k": "Dünyada",
+   "sahne": "rekor",
+   "b": 40.5,
+   "s": 40.84
+  },
+  {
+   "k": "bir",
+   "sahne": "rekor",
+   "b": 40.86,
+   "s": 40.94
+  },
+  {
+   "k": "tedirginlik",
+   "sahne": "rekor",
+   "b": 41,
+   "s": 41.52
+  },
+  {
+   "k": "vardı,",
+   "sahne": "rekor",
+   "b": 41.56,
+   "s": 41.94
+  },
+  {
+   "k": "tedirgin",
+   "sahne": "rekor",
+   "b": 42.42,
+   "s": 42.78
+  },
+  {
+   "k": "olan",
+   "sahne": "rekor",
+   "b": 42.84,
+   "s": 43.06
+  },
+  {
+   "k": "da",
+   "sahne": "rekor",
+   "b": 43.12,
+   "s": 43.26
+  },
+  {
+   "k": "altına",
+   "sahne": "rekor",
+   "b": 43.36,
+   "s": 43.66
+  },
+  {
+   "k": "koşuyordu.",
+   "sahne": "rekor",
+   "b": 43.72,
+   "s": 44.12
+  },
+  {
+   "k": "Sonra",
+   "sahne": "rekor",
+   "b": 44.84,
+   "s": 45.04
+  },
+  {
+   "k": "ocağın",
+   "sahne": "rekor",
+   "b": 45.12,
+   "s": 45.44
+  },
+  {
+   "k": "otuzunda",
+   "sahne": "rekor",
+   "b": 45.5,
+   "s": 46
+  },
+  {
+   "k": "Amerika",
+   "sahne": "rekor",
+   "b": 46.54,
+   "s": 46.84
+  },
+  {
+   "k": "Merkez",
+   "sahne": "rekor",
+   "b": 46.88,
+   "s": 47.24
+  },
+  {
+   "k": "Bankası'nın",
+   "sahne": "rekor",
+   "b": 47.28,
+   "s": 47.82
+  },
+  {
+   "k": "başına",
+   "sahne": "rekor",
+   "b": 47.86,
+   "s": 48.18
+  },
+  {
+   "k": "kimin",
+   "sahne": "rekor",
+   "b": 48.26,
+   "s": 48.48
+  },
+  {
+   "k": "geçeceği",
+   "sahne": "rekor",
+   "b": 48.54,
+   "s": 48.94
+  },
+  {
+   "k": "açıklandı",
+   "sahne": "rekor",
+   "b": 49.02,
+   "s": 49.66
+  },
+  {
+   "k": "ve",
+   "sahne": "rekor",
+   "b": 49.72,
+   "s": 49.88
+  },
+  {
+   "k": "altın",
+   "sahne": "rekor",
+   "b": 50.02,
+   "s": 50.44
+  },
+  {
+   "k": "tek",
+   "sahne": "rekor",
+   "b": 50.52,
+   "s": 50.74
+  },
+  {
+   "k": "günde",
+   "sahne": "rekor",
+   "b": 50.8,
+   "s": 51.08
+  },
+  {
+   "k": "sert",
+   "sahne": "rekor",
+   "b": 51.16,
+   "s": 51.38
+  },
+  {
+   "k": "düştü.",
+   "sahne": "rekor",
+   "b": 51.44,
+   "s": 51.78
+  },
+  {
+   "k": "Yükselişi",
+   "sahne": "rekor",
+   "b": 52.38,
+   "s": 52.82
+  },
+  {
+   "k": "kaçırmamak",
+   "sahne": "rekor",
+   "b": 52.86,
+   "s": 53.34
+  },
+  {
+   "k": "için",
+   "sahne": "rekor",
+   "b": 53.38,
+   "s": 53.56
+  },
+  {
+   "k": "o",
+   "sahne": "rekor",
+   "b": 53.6,
+   "s": 53.66
+  },
+  {
+   "k": "hafta",
+   "sahne": "rekor",
+   "b": 53.7,
+   "s": 53.98
+  },
+  {
+   "k": "alanlar,",
+   "sahne": "rekor",
+   "b": 54.04,
+   "s": 54.48
+  },
+  {
+   "k": "birkaç",
+   "sahne": "rekor",
+   "b": 54.96,
+   "s": 55.28
+  },
+  {
+   "k": "gün",
+   "sahne": "rekor",
+   "b": 55.32,
+   "s": 55.4
+  },
+  {
+   "k": "içinde",
+   "sahne": "rekor",
+   "b": 55.44,
+   "s": 55.72
+  },
+  {
+   "k": "zarara",
+   "sahne": "rekor",
+   "b": 55.76,
+   "s": 56.1
+  },
+  {
+   "k": "geçti.",
+   "sahne": "rekor",
+   "b": 56.14,
+   "s": 56.46
+  },
+  {
+   "k": "Bugün",
+   "sahne": "rekor",
+   "b": 57.2,
+   "s": 57.54
+  },
+  {
+   "k": "aynı",
+   "sahne": "rekor",
+   "b": 57.68,
+   "s": 57.92
+  },
+  {
+   "k": "ons,",
+   "sahne": "rekor",
+   "b": 58.02,
+   "s": 58.24
+  },
+  {
+   "k": "üç",
+   "sahne": "rekor",
+   "b": 58.8,
+   "s": 58.94
+  },
+  {
+   "k": "bin",
+   "sahne": "rekor",
+   "b": 58.94,
+   "s": 59.08
+  },
+  {
+   "k": "altı",
+   "sahne": "rekor",
+   "b": 59.08,
+   "s": 59.22
+  },
+  {
+   "k": "yüz",
+   "sahne": "rekor",
+   "b": 59.22,
+   "s": 59.36
+  },
+  {
+   "k": "dolar",
+   "sahne": "rekor",
+   "b": 59.4,
+   "s": 59.64
+  },
+  {
+   "k": "civarında.",
+   "sahne": "rekor",
+   "b": 59.7,
+   "s": 60.24
+  },
+  {
+   "k": "Yani",
+   "sahne": "rekor",
+   "b": 60.78,
+   "s": 61
+  },
+  {
+   "k": "zirveden",
+   "sahne": "rekor",
+   "b": 61.06,
+   "s": 61.5
+  },
+  {
+   "k": "bu",
+   "sahne": "rekor",
+   "b": 61.54,
+   "s": 61.62
+  },
+  {
+   "k": "yana",
+   "sahne": "rekor",
+   "b": 61.66,
+   "s": 62.26
+  },
+  {
+   "k": "üçte",
+   "sahne": "rekor",
+   "b": 62.32,
+   "s": 62.58
+  },
+  {
+   "k": "birinden",
+   "sahne": "rekor",
+   "b": 62.62,
+   "s": 63
+  },
+  {
+   "k": "fazlası",
+   "sahne": "rekor",
+   "b": 63.06,
+   "s": 63.44
+  },
+  {
+   "k": "gitti.",
+   "sahne": "rekor",
+   "b": 63.48,
+   "s": 63.78
+  },
+  {
+   "k": "Peki",
+   "sahne": "faiz",
+   "b": 64.459,
+   "s": 64.64
+  },
+  {
+   "k": "neden",
+   "sahne": "faiz",
+   "b": 64.68,
+   "s": 64.98
+  },
+  {
+   "k": "düştü?",
+   "sahne": "faiz",
+   "b": 65.04,
+   "s": 65.36
+  },
+  {
+   "k": "Tek",
+   "sahne": "faiz",
+   "b": 66.04,
+   "s": 66.18
+  },
+  {
+   "k": "bir",
+   "sahne": "faiz",
+   "b": 66.22,
+   "s": 66.28
+  },
+  {
+   "k": "sebebi",
+   "sahne": "faiz",
+   "b": 66.34,
+   "s": 66.6
+  },
+  {
+   "k": "yok,",
+   "sahne": "faiz",
+   "b": 66.66,
+   "s": 66.84
+  },
+  {
+   "k": "ama",
+   "sahne": "faiz",
+   "b": 67.4,
+   "s": 67.52
+  },
+  {
+   "k": "en",
+   "sahne": "faiz",
+   "b": 67.56,
+   "s": 67.66
+  },
+  {
+   "k": "çok",
+   "sahne": "faiz",
+   "b": 67.72,
+   "s": 67.86
+  },
+  {
+   "k": "Amerika'daki",
+   "sahne": "faiz",
+   "b": 67.92,
+   "s": 68.38
+  },
+  {
+   "k": "faize",
+   "sahne": "faiz",
+   "b": 68.44,
+   "s": 68.8
+  },
+  {
+   "k": "bakmak",
+   "sahne": "faiz",
+   "b": 68.84,
+   "s": 69.18
+  },
+  {
+   "k": "lazım.",
+   "sahne": "faiz",
+   "b": 69.24,
+   "s": 69.58
+  },
+  {
+   "k": "Şöyle",
+   "sahne": "faiz",
+   "b": 70.32,
+   "s": 70.54
+  },
+  {
+   "k": "düşünün.",
+   "sahne": "faiz",
+   "b": 70.56,
+   "s": 70.9
+  },
+  {
+   "k": "Büyük",
+   "sahne": "faiz",
+   "b": 71.54,
+   "s": 71.72
+  },
+  {
+   "k": "bir",
+   "sahne": "faiz",
+   "b": 71.76,
+   "s": 71.86
+  },
+  {
+   "k": "paranız",
+   "sahne": "faiz",
+   "b": 71.9,
+   "s": 72.26
+  },
+  {
+   "k": "var",
+   "sahne": "faiz",
+   "b": 72.3,
+   "s": 72.62
+  },
+  {
+   "k": "ve",
+   "sahne": "faiz",
+   "b": 72.68,
+   "s": 72.76
+  },
+  {
+   "k": "iki",
+   "sahne": "faiz",
+   "b": 72.82,
+   "s": 72.96
+  },
+  {
+   "k": "seçenek",
+   "sahne": "faiz",
+   "b": 73.02,
+   "s": 73.4
+  },
+  {
+   "k": "duruyor",
+   "sahne": "faiz",
+   "b": 73.44,
+   "s": 73.66
+  },
+  {
+   "k": "önünüzde.",
+   "sahne": "faiz",
+   "b": 73.68,
+   "s": 74.18
+  },
+  {
+   "k": "Birincisi",
+   "sahne": "faiz",
+   "b": 74.86,
+   "s": 75.36
+  },
+  {
+   "k": "altın.",
+   "sahne": "faiz",
+   "b": 75.48,
+   "s": 75.86
+  },
+  {
+   "k": "Alıyorsunuz,",
+   "sahne": "faiz",
+   "b": 76.52,
+   "s": 77.1
+  },
+  {
+   "k": "kasaya",
+   "sahne": "faiz",
+   "b": 77.34,
+   "s": 77.68
+  },
+  {
+   "k": "koyuyorsunuz.",
+   "sahne": "faiz",
+   "b": 77.72,
+   "s": 78.34
+  },
+  {
+   "k": "Bir",
+   "sahne": "faiz",
+   "b": 78.86,
+   "s": 78.94
+  },
+  {
+   "k": "yıl",
+   "sahne": "faiz",
+   "b": 78.98,
+   "s": 79.06
+  },
+  {
+   "k": "sonra",
+   "sahne": "faiz",
+   "b": 79.12,
+   "s": 79.32
+  },
+  {
+   "k": "açtığınızda",
+   "sahne": "faiz",
+   "b": 79.4,
+   "s": 80.08
+  },
+  {
+   "k": "yine",
+   "sahne": "faiz",
+   "b": 80.16,
+   "s": 80.34
+  },
+  {
+   "k": "aynı",
+   "sahne": "faiz",
+   "b": 80.44,
+   "s": 80.62
+  },
+  {
+   "k": "altın.",
+   "sahne": "faiz",
+   "b": 80.68,
+   "s": 81.02
+  },
+  {
+   "k": "Size",
+   "sahne": "faiz",
+   "b": 81.52,
+   "s": 81.74
+  },
+  {
+   "k": "kira",
+   "sahne": "faiz",
+   "b": 81.82,
+   "s": 82.04
+  },
+  {
+   "k": "ödemez,",
+   "sahne": "faiz",
+   "b": 82.16,
+   "s": 82.6
+  },
+  {
+   "k": "faiz",
+   "sahne": "faiz",
+   "b": 82.74,
+   "s": 83.1
+  },
+  {
+   "k": "vermez.",
+   "sahne": "faiz",
+   "b": 83.16,
+   "s": 83.6
+  },
+  {
+   "k": "Kazanmanız",
+   "sahne": "faiz",
+   "b": 84.16,
+   "s": 84.68
+  },
+  {
+   "k": "için",
+   "sahne": "faiz",
+   "b": 84.72,
+   "s": 84.94
+  },
+  {
+   "k": "fiyatının",
+   "sahne": "faiz",
+   "b": 85,
+   "s": 85.38
+  },
+  {
+   "k": "artması",
+   "sahne": "faiz",
+   "b": 85.44,
+   "s": 85.78
+  },
+  {
+   "k": "lazım.",
+   "sahne": "faiz",
+   "b": 85.84,
+   "s": 86.2
+  },
+  {
+   "k": "İkincisi",
+   "sahne": "faiz",
+   "b": 86.94,
+   "s": 87.7
+  },
+  {
+   "k": "Amerikan",
+   "sahne": "faiz",
+   "b": 87.8,
+   "s": 88.2
+  },
+  {
+   "k": "devletine",
+   "sahne": "faiz",
+   "b": 88.24,
+   "s": 88.68
+  },
+  {
+   "k": "borç",
+   "sahne": "faiz",
+   "b": 88.72,
+   "s": 88.98
+  },
+  {
+   "k": "vermek.",
+   "sahne": "faiz",
+   "b": 89.02,
+   "s": 89.46
+  },
+  {
+   "k": "Orada",
+   "sahne": "faiz",
+   "b": 90.08,
+   "s": 90.42
+  },
+  {
+   "k": "para",
+   "sahne": "faiz",
+   "b": 90.48,
+   "s": 90.66
+  },
+  {
+   "k": "yattığı",
+   "sahne": "faiz",
+   "b": 90.72,
+   "s": 91.06
+  },
+  {
+   "k": "yerden",
+   "sahne": "faiz",
+   "b": 91.1,
+   "s": 91.4
+  },
+  {
+   "k": "faiz",
+   "sahne": "faiz",
+   "b": 91.46,
+   "s": 91.76
+  },
+  {
+   "k": "getiriyor.",
+   "sahne": "faiz",
+   "b": 91.8,
+   "s": 92.26
+  },
+  {
+   "k": "Faiz",
+   "sahne": "faiz",
+   "b": 92.96,
+   "s": 93.24
+  },
+  {
+   "k": "düşükken",
+   "sahne": "faiz",
+   "b": 93.28,
+   "s": 93.7
+  },
+  {
+   "k": "altını",
+   "sahne": "faiz",
+   "b": 93.76,
+   "s": 94.02
+  },
+  {
+   "k": "tutmak",
+   "sahne": "faiz",
+   "b": 94.06,
+   "s": 94.38
+  },
+  {
+   "k": "kolay,",
+   "sahne": "faiz",
+   "b": 94.44,
+   "s": 94.78
+  },
+  {
+   "k": "çünkü",
+   "sahne": "faiz",
+   "b": 95.22,
+   "s": 95.42
+  },
+  {
+   "k": "kaçırdığınız",
+   "sahne": "faiz",
+   "b": 95.46,
+   "s": 96
+  },
+  {
+   "k": "bir",
+   "sahne": "faiz",
+   "b": 96.02,
+   "s": 96.1
+  },
+  {
+   "k": "şey",
+   "sahne": "faiz",
+   "b": 96.16,
+   "s": 96.26
+  },
+  {
+   "k": "yok.",
+   "sahne": "faiz",
+   "b": 96.32,
+   "s": 96.52
+  },
+  {
+   "k": "Faiz",
+   "sahne": "faiz",
+   "b": 97.22,
+   "s": 97.5
+  },
+  {
+   "k": "yükselince",
+   "sahne": "faiz",
+   "b": 97.54,
+   "s": 98.16
+  },
+  {
+   "k": "iş",
+   "sahne": "faiz",
+   "b": 98.24,
+   "s": 98.36
+  },
+  {
+   "k": "değişiyor.",
+   "sahne": "faiz",
+   "b": 98.4,
+   "s": 98.9
+  },
+  {
+   "k": "Altında",
+   "sahne": "faiz",
+   "b": 99.54,
+   "s": 99.86
+  },
+  {
+   "k": "beklemenin",
+   "sahne": "faiz",
+   "b": 99.92,
+   "s": 100.38
+  },
+  {
+   "k": "bir",
+   "sahne": "faiz",
+   "b": 100.42,
+   "s": 100.5
+  },
+  {
+   "k": "bedeli",
+   "sahne": "faiz",
+   "b": 100.56,
+   "s": 100.82
+  },
+  {
+   "k": "oluyor.",
+   "sahne": "faiz",
+   "b": 100.88,
+   "s": 101.26
+  },
+  {
+   "k": "Büyük",
+   "sahne": "faiz",
+   "b": 101.84,
+   "s": 102.04
+  },
+  {
+   "k": "para",
+   "sahne": "faiz",
+   "b": 102.1,
+   "s": 102.3
+  },
+  {
+   "k": "da",
+   "sahne": "faiz",
+   "b": 102.34,
+   "s": 102.6
+  },
+  {
+   "k": "yavaş",
+   "sahne": "faiz",
+   "b": 102.66,
+   "s": 102.94
+  },
+  {
+   "k": "yavaş",
+   "sahne": "faiz",
+   "b": 102.96,
+   "s": 103.18
+  },
+  {
+   "k": "oraya",
+   "sahne": "faiz",
+   "b": 103.24,
+   "s": 103.48
+  },
+  {
+   "k": "kayıyor.",
+   "sahne": "faiz",
+   "b": 103.54,
+   "s": 103.9
+  },
+  {
+   "k": "Bu",
+   "sahne": "faiz",
+   "b": 104.56,
+   "s": 104.62
+  },
+  {
+   "k": "yıl",
+   "sahne": "faiz",
+   "b": 104.66,
+   "s": 104.78
+  },
+  {
+   "k": "olan",
+   "sahne": "faiz",
+   "b": 104.86,
+   "s": 105.08
+  },
+  {
+   "k": "da",
+   "sahne": "faiz",
+   "b": 105.12,
+   "s": 105.2
+  },
+  {
+   "k": "buna",
+   "sahne": "faiz",
+   "b": 105.24,
+   "s": 105.42
+  },
+  {
+   "k": "benziyor.",
+   "sahne": "faiz",
+   "b": 105.46,
+   "s": 105.92
+  },
+  {
+   "k": "Amerika",
+   "sahne": "faiz",
+   "b": 106.7,
+   "s": 106.98
+  },
+  {
+   "k": "Merkez",
+   "sahne": "faiz",
+   "b": 107.04,
+   "s": 107.38
+  },
+  {
+   "k": "Bankası,",
+   "sahne": "faiz",
+   "b": 107.42,
+   "s": 107.9
+  },
+  {
+   "k": "kısa",
+   "sahne": "faiz",
+   "b": 108.22,
+   "s": 108.42
+  },
+  {
+   "k": "adıyla",
+   "sahne": "faiz",
+   "b": 108.48,
+   "s": 108.82
+  },
+  {
+   "k": "Fed,",
+   "sahne": "faiz",
+   "b": 108.9,
+   "s": 109.14
+  },
+  {
+   "k": "eylülde",
+   "sahne": "faiz",
+   "b": 109.62,
+   "s": 109.96
+  },
+  {
+   "k": "faizi",
+   "sahne": "faiz",
+   "b": 110.02,
+   "s": 110.3
+  },
+  {
+   "k": "artırdı.",
+   "sahne": "faiz",
+   "b": 110.38,
+   "s": 110.82
+  },
+  {
+   "k": "Aralıkta",
+   "sahne": "faiz",
+   "b": 111.46,
+   "s": 111.82
+  },
+  {
+   "k": "bir",
+   "sahne": "faiz",
+   "b": 111.84,
+   "s": 111.92
+  },
+  {
+   "k": "daha",
+   "sahne": "faiz",
+   "b": 111.96,
+   "s": 112.12
+  },
+  {
+   "k": "artırdı.",
+   "sahne": "faiz",
+   "b": 112.14,
+   "s": 112.54
+  },
+  {
+   "k": "Şu",
+   "sahne": "faiz",
+   "b": 113.22,
+   "s": 113.28
+  },
+  {
+   "k": "an",
+   "sahne": "faiz",
+   "b": 113.34,
+   "s": 113.42
+  },
+  {
+   "k": "faiz",
+   "sahne": "faiz",
+   "b": 113.48,
+   "s": 113.82
+  },
+  {
+   "k": "yüzde",
+   "sahne": "faiz",
+   "b": 113.82,
+   "s": 113.86
+  },
+  {
+   "k": "dört",
+   "sahne": "faiz",
+   "b": 113.86,
+   "s": 114.42
+  },
+  {
+   "k": "ile",
+   "sahne": "faiz",
+   "b": 114.5,
+   "s": 114.68
+  },
+  {
+   "k": "dört",
+   "sahne": "faiz",
+   "b": 115.08,
+   "s": 115.24
+  },
+  {
+   "k": "yirmi",
+   "sahne": "faiz",
+   "b": 115.24,
+   "s": 115.4
+  },
+  {
+   "k": "beş",
+   "sahne": "faiz",
+   "b": 115.4,
+   "s": 115.56
+  },
+  {
+   "k": "arasında.",
+   "sahne": "faiz",
+   "b": 115.6,
+   "s": 116.08
+  },
+  {
+   "k": "Üstüne,",
+   "sahne": "faiz",
+   "b": 116.8,
+   "s": 117.2
+  },
+  {
+   "k": "Fed'deki",
+   "sahne": "faiz",
+   "b": 117.26,
+   "s": 117.66
+  },
+  {
+   "k": "yöneticilerin",
+   "sahne": "faiz",
+   "b": 117.7,
+   "s": 118.34
+  },
+  {
+   "k": "kendi",
+   "sahne": "faiz",
+   "b": 118.4,
+   "s": 118.7
+  },
+  {
+   "k": "tahmini,",
+   "sahne": "faiz",
+   "b": 118.74,
+   "s": 119.24
+  },
+  {
+   "k": "gelecek",
+   "sahne": "faiz",
+   "b": 119.5,
+   "s": 119.9
+  },
+  {
+   "k": "yıl",
+   "sahne": "faiz",
+   "b": 119.92,
+   "s": 120.08
+  },
+  {
+   "k": "iki",
+   "sahne": "faiz",
+   "b": 120.16,
+   "s": 120.34
+  },
+  {
+   "k": "artış",
+   "sahne": "faiz",
+   "b": 120.44,
+   "s": 120.7
+  },
+  {
+   "k": "daha",
+   "sahne": "faiz",
+   "b": 120.74,
+   "s": 120.9
+  },
+  {
+   "k": "olabileceğini",
+   "sahne": "faiz",
+   "b": 120.94,
+   "s": 121.46
+  },
+  {
+   "k": "gösteriyor.",
+   "sahne": "faiz",
+   "b": 121.5,
+   "s": 122.06
+  },
+  {
+   "k": "Bu",
+   "sahne": "faiz",
+   "b": 122.6,
+   "s": 122.66
+  },
+  {
+   "k": "bir",
+   "sahne": "faiz",
+   "b": 122.7,
+   "s": 122.78
+  },
+  {
+   "k": "söz",
+   "sahne": "faiz",
+   "b": 122.84,
+   "s": 123.04
+  },
+  {
+   "k": "değil,",
+   "sahne": "faiz",
+   "b": 123.08,
+   "s": 123.26
+  },
+  {
+   "k": "tahmin.",
+   "sahne": "faiz",
+   "b": 123.58,
+   "s": 123.94
+  },
+  {
+   "k": "Değişebilir.",
+   "sahne": "faiz",
+   "b": 124.34,
+   "s": 124.9
+  },
+  {
+   "k": "Ama",
+   "sahne": "faiz",
+   "b": 125.52,
+   "s": 125.64
+  },
+  {
+   "k": "altının",
+   "sahne": "faiz",
+   "b": 125.72,
+   "s": 126.06
+  },
+  {
+   "k": "üstündeki",
+   "sahne": "faiz",
+   "b": 126.1,
+   "s": 126.52
+  },
+  {
+   "k": "baskının",
+   "sahne": "faiz",
+   "b": 126.56,
+   "s": 127.02
+  },
+  {
+   "k": "nereden",
+   "sahne": "faiz",
+   "b": 127.08,
+   "s": 127.46
+  },
+  {
+   "k": "geldiğini",
+   "sahne": "faiz",
+   "b": 127.52,
+   "s": 127.96
+  },
+  {
+   "k": "anlatıyor.",
+   "sahne": "faiz",
+   "b": 128,
+   "s": 128.46
+  },
+  {
+   "k": "O",
+   "sahne": "destek",
+   "b": 129.34,
+   "s": 129.38
+  },
+  {
+   "k": "zaman",
+   "sahne": "destek",
+   "b": 129.419,
+   "s": 129.6
+  },
+  {
+   "k": "altın",
+   "sahne": "destek",
+   "b": 129.68,
+   "s": 129.94
+  },
+  {
+   "k": "neden",
+   "sahne": "destek",
+   "b": 129.979,
+   "s": 130.259
+  },
+  {
+   "k": "daha",
+   "sahne": "destek",
+   "b": 130.3,
+   "s": 130.479
+  },
+  {
+   "k": "da",
+   "sahne": "destek",
+   "b": 130.52,
+   "s": 130.6
+  },
+  {
+   "k": "düşmedi?",
+   "sahne": "destek",
+   "b": 130.66,
+   "s": 131.12
+  },
+  {
+   "k": "Çünkü",
+   "sahne": "destek",
+   "b": 131.86,
+   "s": 132.26
+  },
+  {
+   "k": "karşı",
+   "sahne": "destek",
+   "b": 132.32,
+   "s": 132.62
+  },
+  {
+   "k": "tarafta",
+   "sahne": "destek",
+   "b": 132.68,
+   "s": 133.02
+  },
+  {
+   "k": "da",
+   "sahne": "destek",
+   "b": 133.06,
+   "s": 133.16
+  },
+  {
+   "k": "sağlam",
+   "sahne": "destek",
+   "b": 133.22,
+   "s": 133.58
+  },
+  {
+   "k": "bir",
+   "sahne": "destek",
+   "b": 133.6,
+   "s": 133.68
+  },
+  {
+   "k": "alıcı",
+   "sahne": "destek",
+   "b": 133.74,
+   "s": 133.98
+  },
+  {
+   "k": "var:",
+   "sahne": "destek",
+   "b": 134.02,
+   "s": 134.2
+  },
+  {
+   "k": "merkez",
+   "sahne": "destek",
+   "b": 134.5,
+   "s": 134.86
+  },
+  {
+   "k": "bankaları.",
+   "sahne": "destek",
+   "b": 134.9,
+   "s": 135.36
+  },
+  {
+   "k": "Ülkeler",
+   "sahne": "destek",
+   "b": 136.16,
+   "s": 136.48
+  },
+  {
+   "k": "kasalarına",
+   "sahne": "destek",
+   "b": 136.58,
+   "s": 137.04
+  },
+  {
+   "k": "altın",
+   "sahne": "destek",
+   "b": 137.1,
+   "s": 137.34
+  },
+  {
+   "k": "koyuyor.",
+   "sahne": "destek",
+   "b": 137.38,
+   "s": 137.72
+  },
+  {
+   "k": "Dünya",
+   "sahne": "destek",
+   "b": 138.48,
+   "s": 138.74
+  },
+  {
+   "k": "Altın",
+   "sahne": "destek",
+   "b": 138.82,
+   "s": 139.06
+  },
+  {
+   "k": "Konseyi'nin",
+   "sahne": "destek",
+   "b": 139.12,
+   "s": 139.58
+  },
+  {
+   "k": "hesabına",
+   "sahne": "destek",
+   "b": 139.6,
+   "s": 140.08
+  },
+  {
+   "k": "göre",
+   "sahne": "destek",
+   "b": 140.12,
+   "s": 140.32
+  },
+  {
+   "k": "temmuzdan",
+   "sahne": "destek",
+   "b": 140.6,
+   "s": 141.06
+  },
+  {
+   "k": "eylüle,",
+   "sahne": "destek",
+   "b": 141.12,
+   "s": 141.8
+  },
+  {
+   "k": "üç",
+   "sahne": "destek",
+   "b": 141.88,
+   "s": 142
+  },
+  {
+   "k": "ayda",
+   "sahne": "destek",
+   "b": 142.08,
+   "s": 142.28
+  },
+  {
+   "k": "üç",
+   "sahne": "destek",
+   "b": 142.52,
+   "s": 142.68
+  },
+  {
+   "k": "yüz",
+   "sahne": "destek",
+   "b": 142.68,
+   "s": 142.84
+  },
+  {
+   "k": "yirmi",
+   "sahne": "destek",
+   "b": 142.84,
+   "s": 143
+  },
+  {
+   "k": "bir",
+   "sahne": "destek",
+   "b": 143,
+   "s": 143.16
+  },
+  {
+   "k": "ton",
+   "sahne": "destek",
+   "b": 143.22,
+   "s": 143.36
+  },
+  {
+   "k": "aldılar.",
+   "sahne": "destek",
+   "b": 143.42,
+   "s": 143.82
+  },
+  {
+   "k": "Geçen",
+   "sahne": "destek",
+   "b": 144.52,
+   "s": 144.8
+  },
+  {
+   "k": "yılın",
+   "sahne": "destek",
+   "b": 144.84,
+   "s": 145.06
+  },
+  {
+   "k": "aynı",
+   "sahne": "destek",
+   "b": 145.16,
+   "s": 145.36
+  },
+  {
+   "k": "döneminden",
+   "sahne": "destek",
+   "b": 145.4,
+   "s": 146.04
+  },
+  {
+   "k": "yüzde",
+   "sahne": "destek",
+   "b": 146.04,
+   "s": 146.08
+  },
+  {
+   "k": "kırk",
+   "sahne": "destek",
+   "b": 146.08,
+   "s": 146.43
+  },
+  {
+   "k": "iki",
+   "sahne": "destek",
+   "b": 146.43,
+   "s": 146.78
+  },
+  {
+   "k": "fazla.",
+   "sahne": "destek",
+   "b": 146.84,
+   "s": 147.2
+  },
+  {
+   "k": "Onlar",
+   "sahne": "destek",
+   "b": 148.14,
+   "s": 148.36
+  },
+  {
+   "k": "sizin",
+   "sahne": "destek",
+   "b": 148.42,
+   "s": 148.62
+  },
+  {
+   "k": "gibi",
+   "sahne": "destek",
+   "b": 148.66,
+   "s": 148.82
+  },
+  {
+   "k": "düğün",
+   "sahne": "destek",
+   "b": 148.88,
+   "s": 149.06
+  },
+  {
+   "k": "için",
+   "sahne": "destek",
+   "b": 149.12,
+   "s": 149.3
+  },
+  {
+   "k": "almıyor.",
+   "sahne": "destek",
+   "b": 149.38,
+   "s": 149.7
+  },
+  {
+   "k": "Haftaya",
+   "sahne": "destek",
+   "b": 150.06,
+   "s": 150.36
+  },
+  {
+   "k": "satmayı",
+   "sahne": "destek",
+   "b": 150.42,
+   "s": 150.76
+  },
+  {
+   "k": "da",
+   "sahne": "destek",
+   "b": 150.8,
+   "s": 150.88
+  },
+  {
+   "k": "düşünmüyorlar.",
+   "sahne": "destek",
+   "b": 150.92,
+   "s": 151.56
+  },
+  {
+   "k": "Yani",
+   "sahne": "destek",
+   "b": 152.24,
+   "s": 152.42
+  },
+  {
+   "k": "bir",
+   "sahne": "destek",
+   "b": 152.46,
+   "s": 152.52
+  },
+  {
+   "k": "tarafta",
+   "sahne": "destek",
+   "b": 152.58,
+   "s": 152.9
+  },
+  {
+   "k": "faiz",
+   "sahne": "destek",
+   "b": 152.98,
+   "s": 153.28
+  },
+  {
+   "k": "aşağı",
+   "sahne": "destek",
+   "b": 153.34,
+   "s": 153.66
+  },
+  {
+   "k": "çekiyor,",
+   "sahne": "destek",
+   "b": 153.72,
+   "s": 154.1
+  },
+  {
+   "k": "öbür",
+   "sahne": "destek",
+   "b": 154.4,
+   "s": 154.56
+  },
+  {
+   "k": "tarafta",
+   "sahne": "destek",
+   "b": 154.6,
+   "s": 154.92
+  },
+  {
+   "k": "bu",
+   "sahne": "destek",
+   "b": 154.96,
+   "s": 155.04
+  },
+  {
+   "k": "alımlar",
+   "sahne": "destek",
+   "b": 155.1,
+   "s": 155.46
+  },
+  {
+   "k": "tutuyor.",
+   "sahne": "destek",
+   "b": 155.54,
+   "s": 155.88
+  },
+  {
+   "k": "Fiyat",
+   "sahne": "destek",
+   "b": 156.58,
+   "s": 156.84
+  },
+  {
+   "k": "bu",
+   "sahne": "destek",
+   "b": 156.9,
+   "s": 157
+  },
+  {
+   "k": "ikisinin",
+   "sahne": "destek",
+   "b": 157.06,
+   "s": 157.44
+  },
+  {
+   "k": "arasında",
+   "sahne": "destek",
+   "b": 157.5,
+   "s": 157.86
+  },
+  {
+   "k": "gidip",
+   "sahne": "destek",
+   "b": 157.9,
+   "s": 158.12
+  },
+  {
+   "k": "geliyor.",
+   "sahne": "destek",
+   "b": 158.18,
+   "s": 158.5
+  },
+  {
+   "k": "Şimdi",
+   "sahne": "gram",
+   "b": 159.42,
+   "s": 159.6
+  },
+  {
+   "k": "bize",
+   "sahne": "gram",
+   "b": 159.64,
+   "s": 159.84
+  },
+  {
+   "k": "gelelim.",
+   "sahne": "gram",
+   "b": 159.88,
+   "s": 160.28
+  },
+  {
+   "k": "Biz",
+   "sahne": "gram",
+   "b": 160.82,
+   "s": 160.96
+  },
+  {
+   "k": "kuyumcudan",
+   "sahne": "gram",
+   "b": 161,
+   "s": 161.6
+  },
+  {
+   "k": "ons",
+   "sahne": "gram",
+   "b": 161.68,
+   "s": 161.88
+  },
+  {
+   "k": "almıyoruz,",
+   "sahne": "gram",
+   "b": 161.96,
+   "s": 162.46
+  },
+  {
+   "k": "gram",
+   "sahne": "gram",
+   "b": 162.7,
+   "s": 162.92
+  },
+  {
+   "k": "alıyoruz,",
+   "sahne": "gram",
+   "b": 162.98,
+   "s": 163.38
+  },
+  {
+   "k": "çeyrek",
+   "sahne": "gram",
+   "b": 163.54,
+   "s": 163.86
+  },
+  {
+   "k": "alıyoruz.",
+   "sahne": "gram",
+   "b": 163.9,
+   "s": 164.32
+  },
+  {
+   "k": "Gram",
+   "sahne": "gram",
+   "b": 165.08,
+   "s": 165.26
+  },
+  {
+   "k": "altının",
+   "sahne": "gram",
+   "b": 165.32,
+   "s": 165.62
+  },
+  {
+   "k": "fiyatında",
+   "sahne": "gram",
+   "b": 165.66,
+   "s": 166.16
+  },
+  {
+   "k": "iki",
+   "sahne": "gram",
+   "b": 166.22,
+   "s": 166.4
+  },
+  {
+   "k": "şey",
+   "sahne": "gram",
+   "b": 166.46,
+   "s": 166.62
+  },
+  {
+   "k": "var.",
+   "sahne": "gram",
+   "b": 166.66,
+   "s": 166.84
+  },
+  {
+   "k": "Biri",
+   "sahne": "gram",
+   "b": 167.34,
+   "s": 167.52
+  },
+  {
+   "k": "dünyadaki",
+   "sahne": "gram",
+   "b": 167.68,
+   "s": 168.18
+  },
+  {
+   "k": "altın",
+   "sahne": "gram",
+   "b": 168.24,
+   "s": 168.52
+  },
+  {
+   "k": "fiyatı,",
+   "sahne": "gram",
+   "b": 168.58,
+   "s": 168.96
+  },
+  {
+   "k": "öbürü",
+   "sahne": "gram",
+   "b": 169.28,
+   "s": 169.5
+  },
+  {
+   "k": "dolar",
+   "sahne": "gram",
+   "b": 169.54,
+   "s": 169.82
+  },
+  {
+   "k": "kuru.",
+   "sahne": "gram",
+   "b": 169.9,
+   "s": 170.06
+  },
+  {
+   "k": "Bakın",
+   "sahne": "gram",
+   "b": 170.8,
+   "s": 171
+  },
+  {
+   "k": "bu",
+   "sahne": "gram",
+   "b": 171.02,
+   "s": 171.1
+  },
+  {
+   "k": "yıl",
+   "sahne": "gram",
+   "b": 171.14,
+   "s": 171.26
+  },
+  {
+   "k": "ne",
+   "sahne": "gram",
+   "b": 171.28,
+   "s": 171.4
+  },
+  {
+   "k": "oldu.",
+   "sahne": "gram",
+   "b": 171.44,
+   "s": 171.66
+  },
+  {
+   "k": "Ons",
+   "sahne": "gram",
+   "b": 172.36,
+   "s": 172.54
+  },
+  {
+   "k": "altın",
+   "sahne": "gram",
+   "b": 172.62,
+   "s": 172.9
+  },
+  {
+   "k": "zirveden",
+   "sahne": "gram",
+   "b": 172.96,
+   "s": 173.5
+  },
+  {
+   "k": "yüzde",
+   "sahne": "gram",
+   "b": 173.5,
+   "s": 173.54
+  },
+  {
+   "k": "otuz",
+   "sahne": "gram",
+   "b": 173.54,
+   "s": 173.91
+  },
+  {
+   "k": "beş",
+   "sahne": "gram",
+   "b": 173.91,
+   "s": 174.28
+  },
+  {
+   "k": "düştü.",
+   "sahne": "gram",
+   "b": 174.32,
+   "s": 174.6
+  },
+  {
+   "k": "Gram",
+   "sahne": "gram",
+   "b": 175.3,
+   "s": 175.52
+  },
+  {
+   "k": "altın",
+   "sahne": "gram",
+   "b": 175.58,
+   "s": 175.8
+  },
+  {
+   "k": "ise",
+   "sahne": "gram",
+   "b": 175.84,
+   "s": 176.08
+  },
+  {
+   "k": "yedi",
+   "sahne": "gram",
+   "b": 176.56,
+   "s": 176.725
+  },
+  {
+   "k": "bin",
+   "sahne": "gram",
+   "b": 176.725,
+   "s": 176.89
+  },
+  {
+   "k": "sekiz",
+   "sahne": "gram",
+   "b": 176.89,
+   "s": 177.055
+  },
+  {
+   "k": "yüz",
+   "sahne": "gram",
+   "b": 177.055,
+   "s": 177.22
+  },
+  {
+   "k": "liradan",
+   "sahne": "gram",
+   "b": 177.26,
+   "s": 177.62
+  },
+  {
+   "k": "altı",
+   "sahne": "gram",
+   "b": 178.04,
+   "s": 178.12
+  },
+  {
+   "k": "bin",
+   "sahne": "gram",
+   "b": 178.12,
+   "s": 178.2
+  },
+  {
+   "k": "liraya",
+   "sahne": "gram",
+   "b": 178.22,
+   "s": 178.5
+  },
+  {
+   "k": "indi.",
+   "sahne": "gram",
+   "b": 178.54,
+   "s": 178.72
+  },
+  {
+   "k": "Bu",
+   "sahne": "gram",
+   "b": 179.42,
+   "s": 179.46
+  },
+  {
+   "k": "da",
+   "sahne": "gram",
+   "b": 179.5,
+   "s": 179.58
+  },
+  {
+   "k": "yüzde",
+   "sahne": "gram",
+   "b": 179.58,
+   "s": 179.6
+  },
+  {
+   "k": "yirmi",
+   "sahne": "gram",
+   "b": 179.6,
+   "s": 179.9
+  },
+  {
+   "k": "üç",
+   "sahne": "gram",
+   "b": 179.9,
+   "s": 180.2
+  },
+  {
+   "k": "eder.",
+   "sahne": "gram",
+   "b": 180.26,
+   "s": 180.48
+  },
+  {
+   "k": "Aynı",
+   "sahne": "gram",
+   "b": 181.32,
+   "s": 181.5
+  },
+  {
+   "k": "altın,",
+   "sahne": "gram",
+   "b": 181.56,
+   "s": 181.88
+  },
+  {
+   "k": "ama",
+   "sahne": "gram",
+   "b": 182.34,
+   "s": 182.46
+  },
+  {
+   "k": "bizde",
+   "sahne": "gram",
+   "b": 182.48,
+   "s": 182.7
+  },
+  {
+   "k": "daha",
+   "sahne": "gram",
+   "b": 182.74,
+   "s": 182.98
+  },
+  {
+   "k": "az",
+   "sahne": "gram",
+   "b": 183.02,
+   "s": 183.12
+  },
+  {
+   "k": "düştü.",
+   "sahne": "gram",
+   "b": 183.18,
+   "s": 183.44
+  },
+  {
+   "k": "Çünkü",
+   "sahne": "gram",
+   "b": 184.12,
+   "s": 184.48
+  },
+  {
+   "k": "o",
+   "sahne": "gram",
+   "b": 184.56,
+   "s": 184.6
+  },
+  {
+   "k": "sırada",
+   "sahne": "gram",
+   "b": 184.68,
+   "s": 184.98
+  },
+  {
+   "k": "dolar",
+   "sahne": "gram",
+   "b": 185.04,
+   "s": 185.32
+  },
+  {
+   "k": "kırk",
+   "sahne": "gram",
+   "b": 185.44,
+   "s": 185.61
+  },
+  {
+   "k": "üç",
+   "sahne": "gram",
+   "b": 185.61,
+   "s": 185.78
+  },
+  {
+   "k": "liradan",
+   "sahne": "gram",
+   "b": 185.82,
+   "s": 186.16
+  },
+  {
+   "k": "elli",
+   "sahne": "gram",
+   "b": 186.4,
+   "s": 186.54
+  },
+  {
+   "k": "bir",
+   "sahne": "gram",
+   "b": 186.54,
+   "s": 186.68
+  },
+  {
+   "k": "liranın",
+   "sahne": "gram",
+   "b": 186.72,
+   "s": 186.96
+  },
+  {
+   "k": "üstüne",
+   "sahne": "gram",
+   "b": 187,
+   "s": 187.3
+  },
+  {
+   "k": "çıktı.",
+   "sahne": "gram",
+   "b": 187.36,
+   "s": 187.6
+  },
+  {
+   "k": "Düşüşün",
+   "sahne": "gram",
+   "b": 188.32,
+   "s": 188.68
+  },
+  {
+   "k": "bir",
+   "sahne": "gram",
+   "b": 188.7,
+   "s": 188.8
+  },
+  {
+   "k": "kısmını",
+   "sahne": "gram",
+   "b": 188.84,
+   "s": 189.16
+  },
+  {
+   "k": "dolar",
+   "sahne": "gram",
+   "b": 189.2,
+   "s": 189.44
+  },
+  {
+   "k": "kapattı.",
+   "sahne": "gram",
+   "b": 189.5,
+   "s": 189.92
+  },
+  {
+   "k": "Buradan",
+   "sahne": "gram",
+   "b": 190.74,
+   "s": 190.98
+  },
+  {
+   "k": "şu",
+   "sahne": "gram",
+   "b": 191.04,
+   "s": 191.14
+  },
+  {
+   "k": "çıkıyor:",
+   "sahne": "gram",
+   "b": 191.2,
+   "s": 191.58
+  },
+  {
+   "k": "Dünyada",
+   "sahne": "gram",
+   "b": 192,
+   "s": 192.42
+  },
+  {
+   "k": "altın",
+   "sahne": "gram",
+   "b": 192.5,
+   "s": 192.76
+  },
+  {
+   "k": "yerinde",
+   "sahne": "gram",
+   "b": 192.8,
+   "s": 193.12
+  },
+  {
+   "k": "saysa",
+   "sahne": "gram",
+   "b": 193.2,
+   "s": 193.54
+  },
+  {
+   "k": "bile,",
+   "sahne": "gram",
+   "b": 193.58,
+   "s": 193.8
+  },
+  {
+   "k": "dolar",
+   "sahne": "gram",
+   "b": 194.16,
+   "s": 194.4
+  },
+  {
+   "k": "artarsa",
+   "sahne": "gram",
+   "b": 194.46,
+   "s": 195.08
+  },
+  {
+   "k": "sizin",
+   "sahne": "gram",
+   "b": 195.14,
+   "s": 195.38
+  },
+  {
+   "k": "gramınız",
+   "sahne": "gram",
+   "b": 195.46,
+   "s": 195.86
+  },
+  {
+   "k": "artar.",
+   "sahne": "gram",
+   "b": 195.92,
+   "s": 196.26
+  },
+  {
+   "k": "Yalnız",
+   "sahne": "gram",
+   "b": 197.06,
+   "s": 197.38
+  },
+  {
+   "k": "gramın",
+   "sahne": "gram",
+   "b": 197.46,
+   "s": 197.76
+  },
+  {
+   "k": "artması,",
+   "sahne": "gram",
+   "b": 197.8,
+   "s": 198.26
+  },
+  {
+   "k": "her",
+   "sahne": "gram",
+   "b": 198.46,
+   "s": 198.58
+  },
+  {
+   "k": "zaman",
+   "sahne": "gram",
+   "b": 198.64,
+   "s": 198.88
+  },
+  {
+   "k": "kazandınız",
+   "sahne": "gram",
+   "b": 198.94,
+   "s": 199.46
+  },
+  {
+   "k": "demek",
+   "sahne": "gram",
+   "b": 199.5,
+   "s": 199.76
+  },
+  {
+   "k": "değil.",
+   "sahne": "gram",
+   "b": 199.8,
+   "s": 200.06
+  },
+  {
+   "k": "TÜİK'e",
+   "sahne": "gram",
+   "b": 200.76,
+   "s": 201.04
+  },
+  {
+   "k": "göre",
+   "sahne": "gram",
+   "b": 201.08,
+   "s": 201.26
+  },
+  {
+   "k": "fiyatlar",
+   "sahne": "gram",
+   "b": 201.3,
+   "s": 201.74
+  },
+  {
+   "k": "son",
+   "sahne": "gram",
+   "b": 201.8,
+   "s": 201.96
+  },
+  {
+   "k": "bir",
+   "sahne": "gram",
+   "b": 202,
+   "s": 202.1
+  },
+  {
+   "k": "yılda",
+   "sahne": "gram",
+   "b": 202.14,
+   "s": 202.36
+  },
+  {
+   "k": "yüzde",
+   "sahne": "gram",
+   "b": 202.36,
+   "s": 202.4
+  },
+  {
+   "k": "otuz",
+   "sahne": "gram",
+   "b": 202.4,
+   "s": 202.9
+  },
+  {
+   "k": "arttı.",
+   "sahne": "gram",
+   "b": 202.96,
+   "s": 203.22
+  },
+  {
+   "k": "Diyelim",
+   "sahne": "gram",
+   "b": 203.86,
+   "s": 204.1
+  },
+  {
+   "k": "ki",
+   "sahne": "gram",
+   "b": 204.14,
+   "s": 204.24
+  },
+  {
+   "k": "yüz",
+   "sahne": "gram",
+   "b": 204.28,
+   "s": 204.44
+  },
+  {
+   "k": "bin",
+   "sahne": "gram",
+   "b": 204.48,
+   "s": 204.58
+  },
+  {
+   "k": "liralık",
+   "sahne": "gram",
+   "b": 204.6,
+   "s": 204.88
+  },
+  {
+   "k": "altınınız",
+   "sahne": "gram",
+   "b": 204.96,
+   "s": 205.42
+  },
+  {
+   "k": "var",
+   "sahne": "gram",
+   "b": 205.46,
+   "s": 205.62
+  },
+  {
+   "k": "ve",
+   "sahne": "gram",
+   "b": 205.8,
+   "s": 205.9
+  },
+  {
+   "k": "bir",
+   "sahne": "gram",
+   "b": 205.98,
+   "s": 206.08
+  },
+  {
+   "k": "yılda",
+   "sahne": "gram",
+   "b": 206.12,
+   "s": 206.36
+  },
+  {
+   "k": "yüz",
+   "sahne": "gram",
+   "b": 206.44,
+   "s": 206.62
+  },
+  {
+   "k": "yirmi",
+   "sahne": "gram",
+   "b": 206.62,
+   "s": 206.8
+  },
+  {
+   "k": "bin",
+   "sahne": "gram",
+   "b": 206.84,
+   "s": 206.94
+  },
+  {
+   "k": "lira",
+   "sahne": "gram",
+   "b": 206.98,
+   "s": 207.14
+  },
+  {
+   "k": "oldu.",
+   "sahne": "gram",
+   "b": 207.2,
+   "s": 207.42
+  },
+  {
+   "k": "Kâğıt",
+   "sahne": "gram",
+   "b": 208.08,
+   "s": 208.28
+  },
+  {
+   "k": "üstünde",
+   "sahne": "gram",
+   "b": 208.34,
+   "s": 208.64
+  },
+  {
+   "k": "yirmi",
+   "sahne": "gram",
+   "b": 208.74,
+   "s": 208.9
+  },
+  {
+   "k": "bin",
+   "sahne": "gram",
+   "b": 208.94,
+   "s": 209.04
+  },
+  {
+   "k": "lira",
+   "sahne": "gram",
+   "b": 209.06,
+   "s": 209.18
+  },
+  {
+   "k": "kazandınız.",
+   "sahne": "gram",
+   "b": 209.24,
+   "s": 209.82
+  },
+  {
+   "k": "Ama",
+   "sahne": "gram",
+   "b": 210.54,
+   "s": 210.66
+  },
+  {
+   "k": "geçen",
+   "sahne": "gram",
+   "b": 210.7,
+   "s": 211.04
+  },
+  {
+   "k": "yıl",
+   "sahne": "gram",
+   "b": 211.08,
+   "s": 211.32
+  },
+  {
+   "k": "yüz",
+   "sahne": "gram",
+   "b": 211.38,
+   "s": 211.54
+  },
+  {
+   "k": "bin",
+   "sahne": "gram",
+   "b": 211.56,
+   "s": 211.68
+  },
+  {
+   "k": "liraya",
+   "sahne": "gram",
+   "b": 211.7,
+   "s": 211.96
+  },
+  {
+   "k": "aldığınız",
+   "sahne": "gram",
+   "b": 212,
+   "s": 212.38
+  },
+  {
+   "k": "şeyler",
+   "sahne": "gram",
+   "b": 212.42,
+   "s": 212.76
+  },
+  {
+   "k": "artık",
+   "sahne": "gram",
+   "b": 212.84,
+   "s": 213.1
+  },
+  {
+   "k": "yüz",
+   "sahne": "gram",
+   "b": 213.18,
+   "s": 213.35
+  },
+  {
+   "k": "otuz",
+   "sahne": "gram",
+   "b": 213.35,
+   "s": 213.52
+  },
+  {
+   "k": "bin",
+   "sahne": "gram",
+   "b": 213.58,
+   "s": 213.68
+  },
+  {
+   "k": "lira.",
+   "sahne": "gram",
+   "b": 213.72,
+   "s": 213.88
+  },
+  {
+   "k": "Yani",
+   "sahne": "gram",
+   "b": 214.68,
+   "s": 215.02
+  },
+  {
+   "k": "elinizdeki",
+   "sahne": "gram",
+   "b": 215.08,
+   "s": 215.58
+  },
+  {
+   "k": "altınla,",
+   "sahne": "gram",
+   "b": 215.64,
+   "s": 216
+  },
+  {
+   "k": "geçen",
+   "sahne": "gram",
+   "b": 216.06,
+   "s": 216.36
+  },
+  {
+   "k": "yıldan",
+   "sahne": "gram",
+   "b": 216.4,
+   "s": 216.68
+  },
+  {
+   "k": "daha",
+   "sahne": "gram",
+   "b": 216.74,
+   "s": 216.94
+  },
+  {
+   "k": "az",
+   "sahne": "gram",
+   "b": 216.98,
+   "s": 217.08
+  },
+  {
+   "k": "şey",
+   "sahne": "gram",
+   "b": 217.14,
+   "s": 217.26
+  },
+  {
+   "k": "alıyorsunuz.",
+   "sahne": "gram",
+   "b": 217.3,
+   "s": 217.86
+  },
+  {
+   "k": "O",
+   "sahne": "gram",
+   "b": 218.6,
+   "s": 218.64
+  },
+  {
+   "k": "yüzden",
+   "sahne": "gram",
+   "b": 218.66,
+   "s": 218.92
+  },
+  {
+   "k": "gramın",
+   "sahne": "gram",
+   "b": 218.96,
+   "s": 219.26
+  },
+  {
+   "k": "kaç",
+   "sahne": "gram",
+   "b": 219.32,
+   "s": 219.52
+  },
+  {
+   "k": "lira",
+   "sahne": "gram",
+   "b": 219.56,
+   "s": 219.68
+  },
+  {
+   "k": "olduğuna",
+   "sahne": "gram",
+   "b": 219.74,
+   "s": 220.04
+  },
+  {
+   "k": "bakarken,",
+   "sahne": "gram",
+   "b": 220.08,
+   "s": 220.62
+  },
+  {
+   "k": "yanına",
+   "sahne": "gram",
+   "b": 220.9,
+   "s": 221.14
+  },
+  {
+   "k": "bir",
+   "sahne": "gram",
+   "b": 221.18,
+   "s": 221.24
+  },
+  {
+   "k": "de",
+   "sahne": "gram",
+   "b": 221.26,
+   "s": 221.36
+  },
+  {
+   "k": "market",
+   "sahne": "gram",
+   "b": 221.4,
+   "s": 221.74
+  },
+  {
+   "k": "fişini",
+   "sahne": "gram",
+   "b": 221.78,
+   "s": 222.06
+  },
+  {
+   "k": "koyun.",
+   "sahne": "gram",
+   "b": 222.1,
+   "s": 222.36
+  },
+  {
+   "k": "Peki",
+   "sahne": "isaretler",
+   "b": 223.34,
+   "s": 223.52
+  },
+  {
+   "k": "yükseliş",
+   "sahne": "isaretler",
+   "b": 223.56,
+   "s": 223.94
+  },
+  {
+   "k": "gelecekse,",
+   "sahne": "isaretler",
+   "b": 223.98,
+   "s": 224.7
+  },
+  {
+   "k": "önceden",
+   "sahne": "isaretler",
+   "b": 224.8,
+   "s": 225.18
+  },
+  {
+   "k": "nereden",
+   "sahne": "isaretler",
+   "b": 225.22,
+   "s": 225.54
+  },
+  {
+   "k": "anlaşılır?",
+   "sahne": "isaretler",
+   "b": 225.6,
+   "s": 226.08
+  },
+  {
+   "k": "Ben",
+   "sahne": "isaretler",
+   "b": 226.8,
+   "s": 226.96
+  },
+  {
+   "k": "üç",
+   "sahne": "isaretler",
+   "b": 227.04,
+   "s": 227.14
+  },
+  {
+   "k": "yere",
+   "sahne": "isaretler",
+   "b": 227.2,
+   "s": 227.36
+  },
+  {
+   "k": "bakardım.",
+   "sahne": "isaretler",
+   "b": 227.4,
+   "s": 227.86
+  },
+  {
+   "k": "İlki",
+   "sahne": "isaretler",
+   "b": 228.56,
+   "s": 228.82
+  },
+  {
+   "k": "Fed.",
+   "sahne": "isaretler",
+   "b": 228.9,
+   "s": 229.1
+  },
+  {
+   "k": "Faizi",
+   "sahne": "isaretler",
+   "b": 229.84,
+   "s": 230.16
+  },
+  {
+   "k": "indirmesini",
+   "sahne": "isaretler",
+   "b": 230.2,
+   "s": 230.66
+  },
+  {
+   "k": "beklemenize",
+   "sahne": "isaretler",
+   "b": 230.7,
+   "s": 231.26
+  },
+  {
+   "k": "bile",
+   "sahne": "isaretler",
+   "b": 231.3,
+   "s": 231.46
+  },
+  {
+   "k": "gerek",
+   "sahne": "isaretler",
+   "b": 231.5,
+   "s": 231.76
+  },
+  {
+   "k": "yok,",
+   "sahne": "isaretler",
+   "b": 231.8,
+   "s": 232
+  },
+  {
+   "k": "artırmayı",
+   "sahne": "isaretler",
+   "b": 232.36,
+   "s": 232.76
+  },
+  {
+   "k": "bıraktığını",
+   "sahne": "isaretler",
+   "b": 232.78,
+   "s": 233.28
+  },
+  {
+   "k": "söylemesi",
+   "sahne": "isaretler",
+   "b": 233.34,
+   "s": 233.8
+  },
+  {
+   "k": "bile",
+   "sahne": "isaretler",
+   "b": 233.82,
+   "s": 234
+  },
+  {
+   "k": "fiyatı",
+   "sahne": "isaretler",
+   "b": 234.04,
+   "s": 234.32
+  },
+  {
+   "k": "oynatabilir.",
+   "sahne": "isaretler",
+   "b": 234.38,
+   "s": 234.98
+  },
+  {
+   "k": "Çünkü",
+   "sahne": "isaretler",
+   "b": 235.7,
+   "s": 235.9
+  },
+  {
+   "k": "piyasa",
+   "sahne": "isaretler",
+   "b": 235.92,
+   "s": 236.24
+  },
+  {
+   "k": "kararı",
+   "sahne": "isaretler",
+   "b": 236.28,
+   "s": 236.62
+  },
+  {
+   "k": "beklemiyor,",
+   "sahne": "isaretler",
+   "b": 236.66,
+   "s": 237.2
+  },
+  {
+   "k": "kokusunu",
+   "sahne": "isaretler",
+   "b": 237.26,
+   "s": 237.62
+  },
+  {
+   "k": "alınca",
+   "sahne": "isaretler",
+   "b": 237.68,
+   "s": 237.96
+  },
+  {
+   "k": "hareket",
+   "sahne": "isaretler",
+   "b": 237.98,
+   "s": 238.3
+  },
+  {
+   "k": "ediyor.",
+   "sahne": "isaretler",
+   "b": 238.36,
+   "s": 238.62
+  },
+  {
+   "k": "İkincisi",
+   "sahne": "isaretler",
+   "b": 239.38,
+   "s": 239.74
+  },
+  {
+   "k": "dolar.",
+   "sahne": "isaretler",
+   "b": 239.8,
+   "s": 240.16
+  },
+  {
+   "k": "Altın",
+   "sahne": "isaretler",
+   "b": 240.74,
+   "s": 241
+  },
+  {
+   "k": "dünyada",
+   "sahne": "isaretler",
+   "b": 241.04,
+   "s": 241.48
+  },
+  {
+   "k": "dolarla",
+   "sahne": "isaretler",
+   "b": 241.54,
+   "s": 241.96
+  },
+  {
+   "k": "satılıyor.",
+   "sahne": "isaretler",
+   "b": 242.02,
+   "s": 242.58
+  },
+  {
+   "k": "Dolar",
+   "sahne": "isaretler",
+   "b": 243.04,
+   "s": 243.34
+  },
+  {
+   "k": "güçlenince,",
+   "sahne": "isaretler",
+   "b": 243.4,
+   "s": 244.34
+  },
+  {
+   "k": "başka",
+   "sahne": "isaretler",
+   "b": 244.4,
+   "s": 244.74
+  },
+  {
+   "k": "para",
+   "sahne": "isaretler",
+   "b": 244.78,
+   "s": 244.94
+  },
+  {
+   "k": "kullanan",
+   "sahne": "isaretler",
+   "b": 245,
+   "s": 245.38
+  },
+  {
+   "k": "herkes",
+   "sahne": "isaretler",
+   "b": 245.42,
+   "s": 245.8
+  },
+  {
+   "k": "için",
+   "sahne": "isaretler",
+   "b": 245.86,
+   "s": 246.06
+  },
+  {
+   "k": "altın",
+   "sahne": "isaretler",
+   "b": 246.14,
+   "s": 246.42
+  },
+  {
+   "k": "pahalanıyor",
+   "sahne": "isaretler",
+   "b": 246.48,
+   "s": 247.08
+  },
+  {
+   "k": "ve",
+   "sahne": "isaretler",
+   "b": 247.12,
+   "s": 247.28
+  },
+  {
+   "k": "alıcı",
+   "sahne": "isaretler",
+   "b": 247.38,
+   "s": 247.62
+  },
+  {
+   "k": "azalıyor.",
+   "sahne": "isaretler",
+   "b": 247.7,
+   "s": 248.18
+  },
+  {
+   "k": "Dolar",
+   "sahne": "isaretler",
+   "b": 248.62,
+   "s": 248.88
+  },
+  {
+   "k": "zayıflarsa",
+   "sahne": "isaretler",
+   "b": 248.94,
+   "s": 249.54
+  },
+  {
+   "k": "tersi",
+   "sahne": "isaretler",
+   "b": 249.6,
+   "s": 249.9
+  },
+  {
+   "k": "oluyor.",
+   "sahne": "isaretler",
+   "b": 249.96,
+   "s": 250.28
+  },
+  {
+   "k": "Üçüncüsü",
+   "sahne": "isaretler",
+   "b": 251.24,
+   "s": 251.9
+  },
+  {
+   "k": "merkez",
+   "sahne": "isaretler",
+   "b": 251.98,
+   "s": 252.38
+  },
+  {
+   "k": "bankalarının",
+   "sahne": "isaretler",
+   "b": 252.42,
+   "s": 253.04
+  },
+  {
+   "k": "alımları.",
+   "sahne": "isaretler",
+   "b": 253.12,
+   "s": 253.58
+  },
+  {
+   "k": "Üç",
+   "sahne": "isaretler",
+   "b": 254.3,
+   "s": 254.4
+  },
+  {
+   "k": "ayda",
+   "sahne": "isaretler",
+   "b": 254.48,
+   "s": 254.64
+  },
+  {
+   "k": "bir",
+   "sahne": "isaretler",
+   "b": 254.68,
+   "s": 254.76
+  },
+  {
+   "k": "açıklanıyor.",
+   "sahne": "isaretler",
+   "b": 254.82,
+   "s": 255.46
+  },
+  {
+   "k": "Alımlar",
+   "sahne": "isaretler",
+   "b": 256,
+   "s": 256.38
+  },
+  {
+   "k": "hızla",
+   "sahne": "isaretler",
+   "b": 256.44,
+   "s": 256.74
+  },
+  {
+   "k": "azalırsa,",
+   "sahne": "isaretler",
+   "b": 256.8,
+   "s": 257.6
+  },
+  {
+   "k": "altını",
+   "sahne": "isaretler",
+   "b": 257.72,
+   "s": 258.019
+  },
+  {
+   "k": "tutan",
+   "sahne": "isaretler",
+   "b": 258.06,
+   "s": 258.32
+  },
+  {
+   "k": "ayaklardan",
+   "sahne": "isaretler",
+   "b": 258.36,
+   "s": 258.98
+  },
+  {
+   "k": "biri",
+   "sahne": "isaretler",
+   "b": 259.019,
+   "s": 259.2
+  },
+  {
+   "k": "zayıflamış",
+   "sahne": "isaretler",
+   "b": 259.26,
+   "s": 259.74
+  },
+  {
+   "k": "demektir.",
+   "sahne": "isaretler",
+   "b": 259.779,
+   "s": 260.18
+  },
+  {
+   "k": "Bir",
+   "sahne": "isaretler",
+   "b": 261.38,
+   "s": 261.44
+  },
+  {
+   "k": "de",
+   "sahne": "isaretler",
+   "b": 261.459,
+   "s": 261.54
+  },
+  {
+   "k": "hiçbir",
+   "sahne": "isaretler",
+   "b": 261.56,
+   "s": 261.82
+  },
+  {
+   "k": "takvimde",
+   "sahne": "isaretler",
+   "b": 261.88,
+   "s": 262.28
+  },
+  {
+   "k": "yazmayan",
+   "sahne": "isaretler",
+   "b": 262.34,
+   "s": 262.74
+  },
+  {
+   "k": "şeyler",
+   "sahne": "isaretler",
+   "b": 262.78,
+   "s": 263.12
+  },
+  {
+   "k": "var.",
+   "sahne": "isaretler",
+   "b": 263.16,
+   "s": 263.38
+  },
+  {
+   "k": "Savaş,",
+   "sahne": "isaretler",
+   "b": 263.9,
+   "s": 264.3
+  },
+  {
+   "k": "banka",
+   "sahne": "isaretler",
+   "b": 264.52,
+   "s": 264.82
+  },
+  {
+   "k": "krizi",
+   "sahne": "isaretler",
+   "b": 264.88,
+   "s": 265.12
+  },
+  {
+   "k": "gibi.",
+   "sahne": "isaretler",
+   "b": 265.16,
+   "s": 265.34
+  },
+  {
+   "k": "Bunlar",
+   "sahne": "isaretler",
+   "b": 266.04,
+   "s": 266.26
+  },
+  {
+   "k": "altını",
+   "sahne": "isaretler",
+   "b": 266.34,
+   "s": 266.7
+  },
+  {
+   "k": "bir",
+   "sahne": "isaretler",
+   "b": 266.74,
+   "s": 266.82
+  },
+  {
+   "k": "gecede",
+   "sahne": "isaretler",
+   "b": 266.86,
+   "s": 267.16
+  },
+  {
+   "k": "yukarı",
+   "sahne": "isaretler",
+   "b": 267.2,
+   "s": 267.44
+  },
+  {
+   "k": "atabilir.",
+   "sahne": "isaretler",
+   "b": 267.5,
+   "s": 267.88
+  },
+  {
+   "k": "Ne",
+   "sahne": "isaretler",
+   "b": 268.48,
+   "s": 268.56
+  },
+  {
+   "k": "zaman",
+   "sahne": "isaretler",
+   "b": 268.6,
+   "s": 268.8
+  },
+  {
+   "k": "olacağını",
+   "sahne": "isaretler",
+   "b": 268.86,
+   "s": 269.24
+  },
+  {
+   "k": "da",
+   "sahne": "isaretler",
+   "b": 269.28,
+   "s": 269.38
+  },
+  {
+   "k": "kimse",
+   "sahne": "isaretler",
+   "b": 269.44,
+   "s": 269.72
+  },
+  {
+   "k": "bilemez.",
+   "sahne": "isaretler",
+   "b": 269.76,
+   "s": 270.14
+  },
+  {
+   "k": "Üçü",
+   "sahne": "isaretler",
+   "b": 271.06,
+   "s": 271.22
+  },
+  {
+   "k": "birden",
+   "sahne": "isaretler",
+   "b": 271.26,
+   "s": 271.54
+  },
+  {
+   "k": "altının",
+   "sahne": "isaretler",
+   "b": 271.6,
+   "s": 271.94
+  },
+  {
+   "k": "lehine",
+   "sahne": "isaretler",
+   "b": 271.98,
+   "s": 272.28
+  },
+  {
+   "k": "dönse",
+   "sahne": "isaretler",
+   "b": 272.34,
+   "s": 272.66
+  },
+  {
+   "k": "bile",
+   "sahne": "isaretler",
+   "b": 272.7,
+   "s": 272.86
+  },
+  {
+   "k": "garanti",
+   "sahne": "isaretler",
+   "b": 272.9,
+   "s": 273.28
+  },
+  {
+   "k": "yok.",
+   "sahne": "isaretler",
+   "b": 273.32,
+   "s": 273.52
+  },
+  {
+   "k": "Sadece",
+   "sahne": "isaretler",
+   "b": 274.06,
+   "s": 274.44
+  },
+  {
+   "k": "ihtimal",
+   "sahne": "isaretler",
+   "b": 274.5,
+   "s": 274.8
+  },
+  {
+   "k": "artar.",
+   "sahne": "isaretler",
+   "b": 274.88,
+   "s": 275.16
+  },
+  {
+   "k": "Size",
+   "sahne": "sabir",
+   "b": 275.9,
+   "s": 276.08
+  },
+  {
+   "k": "bir",
+   "sahne": "sabir",
+   "b": 276.1,
+   "s": 276.18
+  },
+  {
+   "k": "de",
+   "sahne": "sabir",
+   "b": 276.2,
+   "s": 276.3
+  },
+  {
+   "k": "geçmişten",
+   "sahne": "sabir",
+   "b": 276.36,
+   "s": 276.82
+  },
+  {
+   "k": "örnek",
+   "sahne": "sabir",
+   "b": 276.88,
+   "s": 277.12
+  },
+  {
+   "k": "vereyim.",
+   "sahne": "sabir",
+   "b": 277.16,
+   "s": 277.44
+  },
+  {
+   "k": "İki",
+   "sahne": "sabir",
+   "b": 278.22,
+   "s": 278.33
+  },
+  {
+   "k": "bin",
+   "sahne": "sabir",
+   "b": 278.33,
+   "s": 278.44
+  },
+  {
+   "k": "on",
+   "sahne": "sabir",
+   "b": 278.44,
+   "s": 278.55
+  },
+  {
+   "k": "bir",
+   "sahne": "sabir",
+   "b": 278.55,
+   "s": 278.66
+  },
+  {
+   "k": "yılında",
+   "sahne": "sabir",
+   "b": 278.72,
+   "s": 279.06
+  },
+  {
+   "k": "altın",
+   "sahne": "sabir",
+   "b": 279.16,
+   "s": 279.52
+  },
+  {
+   "k": "yine",
+   "sahne": "sabir",
+   "b": 279.58,
+   "s": 279.72
+  },
+  {
+   "k": "rekor",
+   "sahne": "sabir",
+   "b": 279.78,
+   "s": 280.08
+  },
+  {
+   "k": "kırmıştı.",
+   "sahne": "sabir",
+   "b": 280.14,
+   "s": 280.56
+  },
+  {
+   "k": "Bin",
+   "sahne": "sabir",
+   "b": 281,
+   "s": 281.215
+  },
+  {
+   "k": "dokuz",
+   "sahne": "sabir",
+   "b": 281.215,
+   "s": 281.43
+  },
+  {
+   "k": "yüz",
+   "sahne": "sabir",
+   "b": 281.43,
+   "s": 281.645
+  },
+  {
+   "k": "yirmi",
+   "sahne": "sabir",
+   "b": 281.645,
+   "s": 281.86
+  },
+  {
+   "k": "dolar.",
+   "sahne": "sabir",
+   "b": 281.9,
+   "s": 282.16
+  },
+  {
+   "k": "Sonra",
+   "sahne": "sabir",
+   "b": 282.92,
+   "s": 283.14
+  },
+  {
+   "k": "dört",
+   "sahne": "sabir",
+   "b": 283.26,
+   "s": 283.5
+  },
+  {
+   "k": "yıl",
+   "sahne": "sabir",
+   "b": 283.56,
+   "s": 283.68
+  },
+  {
+   "k": "boyunca",
+   "sahne": "sabir",
+   "b": 283.72,
+   "s": 284.08
+  },
+  {
+   "k": "düştü",
+   "sahne": "sabir",
+   "b": 284.16,
+   "s": 284.56
+  },
+  {
+   "k": "ve",
+   "sahne": "sabir",
+   "b": 284.64,
+   "s": 284.78
+  },
+  {
+   "k": "değerinin",
+   "sahne": "sabir",
+   "b": 284.84,
+   "s": 285.32
+  },
+  {
+   "k": "neredeyse",
+   "sahne": "sabir",
+   "b": 285.36,
+   "s": 285.84
+  },
+  {
+   "k": "yarısını",
+   "sahne": "sabir",
+   "b": 285.9,
+   "s": 286.28
+  },
+  {
+   "k": "kaybetti.",
+   "sahne": "sabir",
+   "b": 286.32,
+   "s": 286.76
+  },
+  {
+   "k": "O",
+   "sahne": "sabir",
+   "b": 287.64,
+   "s": 287.68
+  },
+  {
+   "k": "rekoru",
+   "sahne": "sabir",
+   "b": 287.72,
+   "s": 288.04
+  },
+  {
+   "k": "yeniden",
+   "sahne": "sabir",
+   "b": 288.1,
+   "s": 288.46
+  },
+  {
+   "k": "görmek",
+   "sahne": "sabir",
+   "b": 288.5,
+   "s": 288.8
+  },
+  {
+   "k": "için",
+   "sahne": "sabir",
+   "b": 288.84,
+   "s": 289.18
+  },
+  {
+   "k": "iki",
+   "sahne": "sabir",
+   "b": 289.38,
+   "s": 289.513
+  },
+  {
+   "k": "bin",
+   "sahne": "sabir",
+   "b": 289.513,
+   "s": 289.647
+  },
+  {
+   "k": "yirmi",
+   "sahne": "sabir",
+   "b": 289.647,
+   "s": 289.78
+  },
+  {
+   "k": "yılını",
+   "sahne": "sabir",
+   "b": 289.82,
+   "s": 290.04
+  },
+  {
+   "k": "beklemek",
+   "sahne": "sabir",
+   "b": 290.08,
+   "s": 290.46
+  },
+  {
+   "k": "gerekti.",
+   "sahne": "sabir",
+   "b": 290.52,
+   "s": 290.94
+  },
+  {
+   "k": "Yani",
+   "sahne": "sabir",
+   "b": 291.6,
+   "s": 291.88
+  },
+  {
+   "k": "dolar",
+   "sahne": "sabir",
+   "b": 291.94,
+   "s": 292.16
+  },
+  {
+   "k": "olarak",
+   "sahne": "sabir",
+   "b": 292.2,
+   "s": 292.48
+  },
+  {
+   "k": "bakarsanız,",
+   "sahne": "sabir",
+   "b": 292.52,
+   "s": 293.26
+  },
+  {
+   "k": "zirveden",
+   "sahne": "sabir",
+   "b": 293.38,
+   "s": 293.8
+  },
+  {
+   "k": "alan",
+   "sahne": "sabir",
+   "b": 293.84,
+   "s": 294.06
+  },
+  {
+   "k": "biri",
+   "sahne": "sabir",
+   "b": 294.1,
+   "s": 294.28
+  },
+  {
+   "k": "dokuz",
+   "sahne": "sabir",
+   "b": 294.34,
+   "s": 294.66
+  },
+  {
+   "k": "yıla",
+   "sahne": "sabir",
+   "b": 294.7,
+   "s": 294.86
+  },
+  {
+   "k": "yakın",
+   "sahne": "sabir",
+   "b": 294.9,
+   "s": 295.12
+  },
+  {
+   "k": "bekledi.",
+   "sahne": "sabir",
+   "b": 295.16,
+   "s": 295.6
+  },
+  {
+   "k": "Bu",
+   "sahne": "sabir",
+   "b": 296.64,
+   "s": 296.72
+  },
+  {
+   "k": "sefer",
+   "sahne": "sabir",
+   "b": 296.76,
+   "s": 297.04
+  },
+  {
+   "k": "de",
+   "sahne": "sabir",
+   "b": 297.08,
+   "s": 297.14
+  },
+  {
+   "k": "öyle",
+   "sahne": "sabir",
+   "b": 297.18,
+   "s": 297.32
+  },
+  {
+   "k": "olacak",
+   "sahne": "sabir",
+   "b": 297.38,
+   "s": 297.7
+  },
+  {
+   "k": "demiyorum.",
+   "sahne": "sabir",
+   "b": 297.74,
+   "s": 298.26
+  },
+  {
+   "k": "Daha",
+   "sahne": "sabir",
+   "b": 298.7,
+   "s": 298.88
+  },
+  {
+   "k": "kısa",
+   "sahne": "sabir",
+   "b": 298.94,
+   "s": 299.14
+  },
+  {
+   "k": "da",
+   "sahne": "sabir",
+   "b": 299.18,
+   "s": 299.28
+  },
+  {
+   "k": "sürebilir,",
+   "sahne": "sabir",
+   "b": 299.32,
+   "s": 299.76
+  },
+  {
+   "k": "daha",
+   "sahne": "sabir",
+   "b": 299.94,
+   "s": 300.12
+  },
+  {
+   "k": "uzun",
+   "sahne": "sabir",
+   "b": 300.2,
+   "s": 300.42
+  },
+  {
+   "k": "da.",
+   "sahne": "sabir",
+   "b": 300.48,
+   "s": 300.64
+  },
+  {
+   "k": "Ama",
+   "sahne": "sabir",
+   "b": 301.4,
+   "s": 301.68
+  },
+  {
+   "k": "\"altın",
+   "sahne": "sabir",
+   "b": 301.8,
+   "s": 302.08
+  },
+  {
+   "k": "nasılsa",
+   "sahne": "sabir",
+   "b": 302.14,
+   "s": 302.54
+  },
+  {
+   "k": "çıkar\"",
+   "sahne": "sabir",
+   "b": 302.6,
+   "s": 302.88
+  },
+  {
+   "k": "diyen",
+   "sahne": "sabir",
+   "b": 302.94,
+   "s": 303.16
+  },
+  {
+   "k": "birine",
+   "sahne": "sabir",
+   "b": 303.2,
+   "s": 303.42
+  },
+  {
+   "k": "şunu",
+   "sahne": "sabir",
+   "b": 303.48,
+   "s": 303.66
+  },
+  {
+   "k": "sorun:",
+   "sahne": "sabir",
+   "b": 303.72,
+   "s": 304.02
+  },
+  {
+   "k": "Ne",
+   "sahne": "sabir",
+   "b": 304.56,
+   "s": 304.66
+  },
+  {
+   "k": "zamana",
+   "sahne": "sabir",
+   "b": 304.7,
+   "s": 305.02
+  },
+  {
+   "k": "kadar",
+   "sahne": "sabir",
+   "b": 305.06,
+   "s": 305.28
+  },
+  {
+   "k": "bekleyebilirsin?",
+   "sahne": "sabir",
+   "b": 305.32,
+   "s": 306.02
+  },
+  {
+   "k": "Başta",
+   "sahne": "makas",
+   "b": 306.7,
+   "s": 306.98
+  },
+  {
+   "k": "bir",
+   "sahne": "makas",
+   "b": 307.02,
+   "s": 307.1
+  },
+  {
+   "k": "masraftan",
+   "sahne": "makas",
+   "b": 307.16,
+   "s": 307.7
+  },
+  {
+   "k": "bahsetmiştim.",
+   "sahne": "makas",
+   "b": 307.74,
+   "s": 308.42
+  },
+  {
+   "k": "Adı",
+   "sahne": "makas",
+   "b": 308.68,
+   "s": 308.8
+  },
+  {
+   "k": "makas.",
+   "sahne": "makas",
+   "b": 308.86,
+   "s": 309.24
+  },
+  {
+   "k": "Kuyumcuda",
+   "sahne": "makas",
+   "b": 310,
+   "s": 310.42
+  },
+  {
+   "k": "iki",
+   "sahne": "makas",
+   "b": 310.46,
+   "s": 310.64
+  },
+  {
+   "k": "fiyat",
+   "sahne": "makas",
+   "b": 310.68,
+   "s": 310.96
+  },
+  {
+   "k": "var.",
+   "sahne": "makas",
+   "b": 311,
+   "s": 311.18
+  },
+  {
+   "k": "Biri",
+   "sahne": "makas",
+   "b": 311.74,
+   "s": 311.92
+  },
+  {
+   "k": "size",
+   "sahne": "makas",
+   "b": 311.96,
+   "s": 312.18
+  },
+  {
+   "k": "sattığı",
+   "sahne": "makas",
+   "b": 312.24,
+   "s": 312.62
+  },
+  {
+   "k": "fiyat,",
+   "sahne": "makas",
+   "b": 312.68,
+   "s": 312.96
+  },
+  {
+   "k": "biri",
+   "sahne": "makas",
+   "b": 313.32,
+   "s": 313.5
+  },
+  {
+   "k": "sizden",
+   "sahne": "makas",
+   "b": 313.54,
+   "s": 313.86
+  },
+  {
+   "k": "aldığı",
+   "sahne": "makas",
+   "b": 313.92,
+   "s": 314.2
+  },
+  {
+   "k": "fiyat.",
+   "sahne": "makas",
+   "b": 314.24,
+   "s": 314.56
+  },
+  {
+   "k": "Bugün",
+   "sahne": "makas",
+   "b": 315.36,
+   "s": 315.6
+  },
+  {
+   "k": "baktığım",
+   "sahne": "makas",
+   "b": 315.64,
+   "s": 315.98
+  },
+  {
+   "k": "bir",
+   "sahne": "makas",
+   "b": 316,
+   "s": 316.08
+  },
+  {
+   "k": "listede",
+   "sahne": "makas",
+   "b": 316.12,
+   "s": 316.5
+  },
+  {
+   "k": "çeyreğin",
+   "sahne": "makas",
+   "b": 316.58,
+   "s": 316.96
+  },
+  {
+   "k": "alışıyla",
+   "sahne": "makas",
+   "b": 317.04,
+   "s": 317.3
+  },
+  {
+   "k": "satışı",
+   "sahne": "makas",
+   "b": 317.54,
+   "s": 317.9
+  },
+  {
+   "k": "arasında",
+   "sahne": "makas",
+   "b": 317.96,
+   "s": 318.48
+  },
+  {
+   "k": "iki",
+   "sahne": "makas",
+   "b": 318.72,
+   "s": 318.8
+  },
+  {
+   "k": "yüz",
+   "sahne": "makas",
+   "b": 318.8,
+   "s": 318.88
+  },
+  {
+   "k": "liradan",
+   "sahne": "makas",
+   "b": 318.92,
+   "s": 319.28
+  },
+  {
+   "k": "biraz",
+   "sahne": "makas",
+   "b": 319.32,
+   "s": 319.6
+  },
+  {
+   "k": "fazla",
+   "sahne": "makas",
+   "b": 319.64,
+   "s": 319.94
+  },
+  {
+   "k": "fark",
+   "sahne": "makas",
+   "b": 319.98,
+   "s": 320.2
+  },
+  {
+   "k": "vardı.",
+   "sahne": "makas",
+   "b": 320.22,
+   "s": 320.48
+  },
+  {
+   "k": "Yerine",
+   "sahne": "makas",
+   "b": 320.9,
+   "s": 321.14
+  },
+  {
+   "k": "göre",
+   "sahne": "makas",
+   "b": 321.18,
+   "s": 321.34
+  },
+  {
+   "k": "değişir.",
+   "sahne": "makas",
+   "b": 321.38,
+   "s": 321.78
+  },
+  {
+   "k": "Yani",
+   "sahne": "makas",
+   "b": 322.52,
+   "s": 322.72
+  },
+  {
+   "k": "çeyreği",
+   "sahne": "makas",
+   "b": 322.8,
+   "s": 323.12
+  },
+  {
+   "k": "sabah",
+   "sahne": "makas",
+   "b": 323.18,
+   "s": 323.44
+  },
+  {
+   "k": "alıp",
+   "sahne": "makas",
+   "b": 323.48,
+   "s": 323.7
+  },
+  {
+   "k": "akşam",
+   "sahne": "makas",
+   "b": 323.78,
+   "s": 324.08
+  },
+  {
+   "k": "geri",
+   "sahne": "makas",
+   "b": 324.14,
+   "s": 324.3
+  },
+  {
+   "k": "götürseniz,",
+   "sahne": "makas",
+   "b": 324.34,
+   "s": 325.12
+  },
+  {
+   "k": "fiyat",
+   "sahne": "makas",
+   "b": 325.2,
+   "s": 325.5
+  },
+  {
+   "k": "hiç",
+   "sahne": "makas",
+   "b": 325.58,
+   "s": 325.76
+  },
+  {
+   "k": "oynamasa",
+   "sahne": "makas",
+   "b": 325.82,
+   "s": 326.28
+  },
+  {
+   "k": "bile",
+   "sahne": "makas",
+   "b": 326.32,
+   "s": 326.62
+  },
+  {
+   "k": "iki",
+   "sahne": "makas",
+   "b": 326.86,
+   "s": 326.94
+  },
+  {
+   "k": "yüz",
+   "sahne": "makas",
+   "b": 326.94,
+   "s": 327.02
+  },
+  {
+   "k": "lira",
+   "sahne": "makas",
+   "b": 327.06,
+   "s": 327.22
+  },
+  {
+   "k": "eksiksiniz.",
+   "sahne": "makas",
+   "b": 327.28,
+   "s": 327.82
+  },
+  {
+   "k": "Bilezikte",
+   "sahne": "makas",
+   "b": 328.58,
+   "s": 329.02
+  },
+  {
+   "k": "bir",
+   "sahne": "makas",
+   "b": 329.04,
+   "s": 329.1
+  },
+  {
+   "k": "de",
+   "sahne": "makas",
+   "b": 329.14,
+   "s": 329.2
+  },
+  {
+   "k": "işçilik",
+   "sahne": "makas",
+   "b": 329.26,
+   "s": 329.62
+  },
+  {
+   "k": "var.",
+   "sahne": "makas",
+   "b": 329.66,
+   "s": 329.9
+  },
+  {
+   "k": "Onu",
+   "sahne": "makas",
+   "b": 330.42,
+   "s": 330.58
+  },
+  {
+   "k": "öderken",
+   "sahne": "makas",
+   "b": 330.66,
+   "s": 331.1
+  },
+  {
+   "k": "veriyorsunuz,",
+   "sahne": "makas",
+   "b": 331.14,
+   "s": 331.76
+  },
+  {
+   "k": "bozdururken",
+   "sahne": "makas",
+   "b": 332,
+   "s": 332.6
+  },
+  {
+   "k": "çoğu",
+   "sahne": "makas",
+   "b": 332.66,
+   "s": 332.82
+  },
+  {
+   "k": "zaman",
+   "sahne": "makas",
+   "b": 332.9,
+   "s": 333.12
+  },
+  {
+   "k": "geri",
+   "sahne": "makas",
+   "b": 333.18,
+   "s": 333.34
+  },
+  {
+   "k": "alamıyorsunuz.",
+   "sahne": "makas",
+   "b": 333.4,
+   "s": 334
+  },
+  {
+   "k": "O",
+   "sahne": "makas",
+   "b": 334.76,
+   "s": 334.8
+  },
+  {
+   "k": "yüzden",
+   "sahne": "makas",
+   "b": 334.84,
+   "s": 335.04
+  },
+  {
+   "k": "kısa",
+   "sahne": "makas",
+   "b": 335.24,
+   "s": 335.46
+  },
+  {
+   "k": "süreliğine",
+   "sahne": "makas",
+   "b": 335.52,
+   "s": 335.92
+  },
+  {
+   "k": "altına",
+   "sahne": "makas",
+   "b": 335.98,
+   "s": 336.28
+  },
+  {
+   "k": "girip",
+   "sahne": "makas",
+   "b": 336.32,
+   "s": 336.52
+  },
+  {
+   "k": "çıkmak,",
+   "sahne": "makas",
+   "b": 336.58,
+   "s": 336.96
+  },
+  {
+   "k": "göründüğünden",
+   "sahne": "makas",
+   "b": 337.22,
+   "s": 337.78
+  },
+  {
+   "k": "pahalı.",
+   "sahne": "makas",
+   "b": 337.82,
+   "s": 338.2
+  },
+  {
+   "k": "Elinizde",
+   "sahne": "kapanis",
+   "b": 339.06,
+   "s": 339.4
+  },
+  {
+   "k": "altın",
+   "sahne": "kapanis",
+   "b": 339.46,
+   "s": 339.74
+  },
+  {
+   "k": "varsa,",
+   "sahne": "kapanis",
+   "b": 339.78,
+   "s": 340.2
+  },
+  {
+   "k": "ya",
+   "sahne": "kapanis",
+   "b": 340.42,
+   "s": 340.46
+  },
+  {
+   "k": "da",
+   "sahne": "kapanis",
+   "b": 340.5,
+   "s": 340.6
+  },
+  {
+   "k": "almayı",
+   "sahne": "kapanis",
+   "b": 340.66,
+   "s": 340.92
+  },
+  {
+   "k": "düşünüyorsanız,",
+   "sahne": "kapanis",
+   "b": 340.96,
+   "s": 341.64
+  },
+  {
+   "k": "önce",
+   "sahne": "kapanis",
+   "b": 342.08,
+   "s": 342.26
+  },
+  {
+   "k": "bu",
+   "sahne": "kapanis",
+   "b": 342.3,
+   "s": 342.42
+  },
+  {
+   "k": "paraya",
+   "sahne": "kapanis",
+   "b": 342.46,
+   "s": 342.76
+  },
+  {
+   "k": "ne",
+   "sahne": "kapanis",
+   "b": 342.82,
+   "s": 342.9
+  },
+  {
+   "k": "zaman",
+   "sahne": "kapanis",
+   "b": 342.96,
+   "s": 343.16
+  },
+  {
+   "k": "ihtiyacınız",
+   "sahne": "kapanis",
+   "b": 343.22,
+   "s": 343.74
+  },
+  {
+   "k": "olacağını",
+   "sahne": "kapanis",
+   "b": 343.8,
+   "s": 344.16
+  },
+  {
+   "k": "düşünün.",
+   "sahne": "kapanis",
+   "b": 344.2,
+   "s": 344.56
+  },
+  {
+   "k": "Üç",
+   "sahne": "kapanis",
+   "b": 345.32,
+   "s": 345.42
+  },
+  {
+   "k": "ay",
+   "sahne": "kapanis",
+   "b": 345.5,
+   "s": 345.58
+  },
+  {
+   "k": "sonra",
+   "sahne": "kapanis",
+   "b": 345.62,
+   "s": 345.9
+  },
+  {
+   "k": "kira",
+   "sahne": "kapanis",
+   "b": 345.96,
+   "s": 346.22
+  },
+  {
+   "k": "ya",
+   "sahne": "kapanis",
+   "b": 346.26,
+   "s": 346.32
+  },
+  {
+   "k": "da",
+   "sahne": "kapanis",
+   "b": 346.36,
+   "s": 346.46
+  },
+  {
+   "k": "okul",
+   "sahne": "kapanis",
+   "b": 346.52,
+   "s": 346.72
+  },
+  {
+   "k": "parası",
+   "sahne": "kapanis",
+   "b": 346.78,
+   "s": 347.04
+  },
+  {
+   "k": "olacaksa,",
+   "sahne": "kapanis",
+   "b": 347.08,
+   "s": 347.94
+  },
+  {
+   "k": "altının",
+   "sahne": "kapanis",
+   "b": 348.02,
+   "s": 348.38
+  },
+  {
+   "k": "o",
+   "sahne": "kapanis",
+   "b": 348.42,
+   "s": 348.46
+  },
+  {
+   "k": "gün",
+   "sahne": "kapanis",
+   "b": 348.52,
+   "s": 348.66
+  },
+  {
+   "k": "nerede",
+   "sahne": "kapanis",
+   "b": 348.7,
+   "s": 348.98
+  },
+  {
+   "k": "olacağını",
+   "sahne": "kapanis",
+   "b": 349.02,
+   "s": 349.44
+  },
+  {
+   "k": "kimse",
+   "sahne": "kapanis",
+   "b": 349.5,
+   "s": 349.76
+  },
+  {
+   "k": "size",
+   "sahne": "kapanis",
+   "b": 349.8,
+   "s": 349.98
+  },
+  {
+   "k": "söyleyemez.",
+   "sahne": "kapanis",
+   "b": 350.04,
+   "s": 350.6
+  },
+  {
+   "k": "Yıllarca",
+   "sahne": "kapanis",
+   "b": 351.38,
+   "s": 351.84
+  },
+  {
+   "k": "dokunmayacağınız",
+   "sahne": "kapanis",
+   "b": 351.9,
+   "s": 352.62
+  },
+  {
+   "k": "bir",
+   "sahne": "kapanis",
+   "b": 352.64,
+   "s": 352.74
+  },
+  {
+   "k": "paraysa,",
+   "sahne": "kapanis",
+   "b": 352.8,
+   "s": 353.26
+  },
+  {
+   "k": "bugünkü",
+   "sahne": "kapanis",
+   "b": 353.66,
+   "s": 353.98
+  },
+  {
+   "k": "düşüş",
+   "sahne": "kapanis",
+   "b": 354.02,
+   "s": 354.4
+  },
+  {
+   "k": "o",
+   "sahne": "kapanis",
+   "b": 354.46,
+   "s": 354.5
+  },
+  {
+   "k": "kadar",
+   "sahne": "kapanis",
+   "b": 354.56,
+   "s": 354.78
+  },
+  {
+   "k": "korkutucu",
+   "sahne": "kapanis",
+   "b": 354.86,
+   "s": 355.32
+  },
+  {
+   "k": "görünmez.",
+   "sahne": "kapanis",
+   "b": 355.36,
+   "s": 355.82
+  },
+  {
+   "k": "Ama",
+   "sahne": "kapanis",
+   "b": 356.32,
+   "s": 356.44
+  },
+  {
+   "k": "orada",
+   "sahne": "kapanis",
+   "b": 356.5,
+   "s": 356.66
+  },
+  {
+   "k": "da",
+   "sahne": "kapanis",
+   "b": 356.72,
+   "s": 356.78
+  },
+  {
+   "k": "bütün",
+   "sahne": "kapanis",
+   "b": 356.82,
+   "s": 357.06
+  },
+  {
+   "k": "parayı",
+   "sahne": "kapanis",
+   "b": 357.1,
+   "s": 357.34
+  },
+  {
+   "k": "tek",
+   "sahne": "kapanis",
+   "b": 357.4,
+   "s": 357.54
+  },
+  {
+   "k": "yere",
+   "sahne": "kapanis",
+   "b": 357.56,
+   "s": 357.72
+  },
+  {
+   "k": "koymanın",
+   "sahne": "kapanis",
+   "b": 357.76,
+   "s": 358.14
+  },
+  {
+   "k": "riski",
+   "sahne": "kapanis",
+   "b": 358.18,
+   "s": 358.44
+  },
+  {
+   "k": "var.",
+   "sahne": "kapanis",
+   "b": 358.48,
+   "s": 358.68
+  },
+  {
+   "k": "Ne",
+   "sahne": "kapanis",
+   "b": 359.38,
+   "s": 359.48
+  },
+  {
+   "k": "alın",
+   "sahne": "kapanis",
+   "b": 359.54,
+   "s": 359.74
+  },
+  {
+   "k": "diyorum",
+   "sahne": "kapanis",
+   "b": 359.78,
+   "s": 360.04
+  },
+  {
+   "k": "ne",
+   "sahne": "kapanis",
+   "b": 360.1,
+   "s": 360.18
+  },
+  {
+   "k": "satın.",
+   "sahne": "kapanis",
+   "b": 360.24,
+   "s": 360.54
+  },
+  {
+   "k": "O",
+   "sahne": "kapanis",
+   "b": 360.58,
+   "s": 360.62
+  },
+  {
+   "k": "karar",
+   "sahne": "kapanis",
+   "b": 360.68,
+   "s": 360.9
+  },
+  {
+   "k": "sizin.",
+   "sahne": "kapanis",
+   "b": 360.94,
+   "s": 361.24
+  },
+  {
+   "k": "Altın",
+   "sahne": "kapanis",
+   "b": 361.96,
+   "s": 362.2
+  },
+  {
+   "k": "ne",
+   "sahne": "kapanis",
+   "b": 362.22,
+   "s": 362.32
+  },
+  {
+   "k": "zaman",
+   "sahne": "kapanis",
+   "b": 362.36,
+   "s": 362.58
+  },
+  {
+   "k": "yükselecek",
+   "sahne": "kapanis",
+   "b": 362.62,
+   "s": 363.1
+  },
+  {
+   "k": "diye",
+   "sahne": "kapanis",
+   "b": 363.14,
+   "s": 363.28
+  },
+  {
+   "k": "merak",
+   "sahne": "kapanis",
+   "b": 363.32,
+   "s": 363.6
+  },
+  {
+   "k": "ettiğinizde",
+   "sahne": "kapanis",
+   "b": 363.66,
+   "s": 364.14
+  },
+  {
+   "k": "de",
+   "sahne": "kapanis",
+   "b": 364.2,
+   "s": 364.48
+  },
+  {
+   "k": "tarih",
+   "sahne": "kapanis",
+   "b": 364.54,
+   "s": 364.84
+  },
+  {
+   "k": "verenleri",
+   "sahne": "kapanis",
+   "b": 364.88,
+   "s": 365.34
+  },
+  {
+   "k": "bırakın,",
+   "sahne": "kapanis",
+   "b": 365.4,
+   "s": 365.82
+  },
+  {
+   "k": "Fed",
+   "sahne": "kapanis",
+   "b": 366.1,
+   "s": 366.3
+  },
+  {
+   "k": "ne",
+   "sahne": "kapanis",
+   "b": 366.34,
+   "s": 366.42
+  },
+  {
+   "k": "demiş",
+   "sahne": "kapanis",
+   "b": 366.46,
+   "s": 366.7
+  },
+  {
+   "k": "ona",
+   "sahne": "kapanis",
+   "b": 366.76,
+   "s": 366.88
+  },
+  {
+   "k": "bakın.",
+   "sahne": "kapanis",
+   "b": 366.92,
+   "s": 367.18
+  },
+  {
+   "k": "Bir",
+   "sahne": "kapanis",
+   "b": 367.94,
+   "s": 368.02
+  },
+  {
+   "k": "sonraki",
+   "sahne": "kapanis",
+   "b": 368.08,
+   "s": 368.42
+  },
+  {
+   "k": "videoda",
+   "sahne": "kapanis",
+   "b": 368.46,
+   "s": 369.08
+  },
+  {
+   "k": "hangi",
+   "sahne": "kapanis",
+   "b": 369.14,
+   "s": 369.38
+  },
+  {
+   "k": "etiketin",
+   "sahne": "kapanis",
+   "b": 369.42,
+   "s": 369.78
+  },
+  {
+   "k": "arkasına",
+   "sahne": "kapanis",
+   "b": 369.84,
+   "s": 370.2
+  },
+  {
+   "k": "bakalım,",
+   "sahne": "kapanis",
+   "b": 370.22,
+   "s": 370.56
+  },
+  {
+   "k": "yorumlara",
+   "sahne": "kapanis",
+   "b": 370.88,
+   "s": 371.24
+  },
+  {
+   "k": "yazın.",
+   "sahne": "kapanis",
+   "b": 371.28,
+   "s": 371.5
+  }
+ ]
+}

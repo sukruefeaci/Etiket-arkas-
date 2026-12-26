@@ -13,9 +13,9 @@ export const EtiketOn: React.FC<{urun: string; ilk: string; fiyat: string; p: nu
     <div style={{position: 'absolute', inset: 0, background: renk.kart, ...kose(52), boxShadow: golge.kart, overflow: 'hidden', color: renk.murekkep}}>
       <div style={{height: 96, background: renk.sari, padding: '0 48px', display: 'flex', alignItems: 'center', fontSize: 38, fontWeight: 650, letterSpacing: '-0.02em'}}>{urun}</div>
       <div style={{position: 'absolute', left: 42, top: 134, display: 'flex', alignItems: 'flex-start', fontWeight: 760, letterSpacing: '-0.055em'}}>
-        <Sayac ilk={iLira} son={lira} p={p} boy={232} />
+        <Sayac ilk={iLira} son={lira} p={p} boy={lira.length > 4 ? 176 : 232} />
         <span style={{display: 'flex', flexDirection: 'column', marginLeft: 20, marginTop: 22, letterSpacing: '-0.03em'}}>
-          <Sayac ilk={',' + iKurus} son={',' + kurus} p={p} boy={104} />
+          <Sayac ilk={',' + iKurus} son={',' + kurus} p={p} boy={lira.length > 4 ? 80 : 104} />
           <span style={{fontSize: 40, fontWeight: 600, marginLeft: 26, letterSpacing: 0, color: renk.gri}}>TL</span>
         </span>
       </div>

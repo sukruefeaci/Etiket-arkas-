@@ -1,6 +1,6 @@
 # Altın ne zaman yükselecek? (uzun video, 6-7 dakika)
 
-Durum: onay bekliyor. Fiyatlar 26 Aralık 2026'ya ait, kayıttan önce yeniden bakılacak.
+Durum: seslendirildi (26 Aralık 2026, Google AI Studio). Fiyatlar o güne ait.
 
 ## soru
 
