@@ -11,13 +11,14 @@ const hazir = '/opt/pw-browsers/headless_shell_as_downloaded/chrome-headless-she
 const browserExecutable = existsSync(hazir) ? hazir : null;
 rmSync('cikti/kareler', {recursive: true, force: true});
 mkdirSync('cikti/kareler', {recursive: true});
+const chromiumOptions = {gl: 'swangle'};
 const serveUrl = await bundle({entryPoint: 'src/index.ts'});
-const composition = await selectComposition({serveUrl, id, browserExecutable});
-const tarayici = await openBrowser('chrome', {browserExecutable});
+const composition = await selectComposition({serveUrl, id, browserExecutable, chromiumOptions});
+const tarayici = await openBrowser('chrome', {browserExecutable, chromiumOptions});
 const sira = anlar.map((sn, i) => ({sn, i}));
 await Promise.all(Array.from({length: 3}, async () => {
   for (let k; (k = sira.shift());)
-    await renderStill({serveUrl, composition, puppeteerInstance: tarayici, browserExecutable, imageFormat: 'jpeg', scale: 0.5,
+    await renderStill({serveUrl, composition, puppeteerInstance: tarayici, browserExecutable, chromiumOptions, imageFormat: 'jpeg', scale: 0.5,
       frame: Math.min(composition.durationInFrames - 1, Math.round(k.sn * composition.fps)), output: `cikti/kareler/${String(k.i).padStart(3, '0')}.jpeg`});
 }));
 await tarayici.close({silent: true});

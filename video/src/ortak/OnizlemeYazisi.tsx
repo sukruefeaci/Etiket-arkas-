@@ -14,5 +14,9 @@ export const OnizlemeYazisi: React.FC<{zaman: Zaman}> = ({zaman}) => {
     yeni = /[.?!]$/.test(w.k);
   }
   const simdi = cumleler.filter((c) => c.b <= t).at(-1);
-  return simdi ? <div style={{position: 'absolute', left: 0, right: 0, bottom: 46, textAlign: 'center', fontSize: 38, fontWeight: 520, letterSpacing: '-0.015em', color: renk.gri}}>{simdi.metin}</div> : null;
+  return simdi ? (
+    <div style={{position: 'absolute', left: 0, right: 0, bottom: 34, display: 'flex', justifyContent: 'center'}}>
+      <span style={{padding: '14px 34px', borderRadius: 40, background: 'rgba(21,21,26,.82)', color: renk.kart, fontSize: 34, fontWeight: 540, letterSpacing: '-0.015em'}}>{simdi.metin}</span>
+    </div>
+  ) : null;
 };

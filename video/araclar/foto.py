@@ -1,0 +1,66 @@
+"""Wikimedia Commons'ta ticari kullanıma açık fotoğraf arar ve indirir.
+
+  python3 araclar/foto.py ara "Eccles Building Federal Reserve"
+  python3 araclar/foto.py indir "File:....jpg" <video> <ad>
+
+İndirilen fotoğraf public/<video>/foto/<ad>.jpg olur, lisans ve sahibi
+videolar/<video>/fotograflar.json içine yazılır.
+"""
+import html
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+KOK = Path(__file__).resolve().parent.parent
+API = "https://commons.wikimedia.org/w/api.php"
+BASLIK = {"User-Agent": "video-photo-tool/1.0"}
+# NC (ticari olmaz), ND (değiştirilemez) ve SA (videoyu da aynı lisansa bağlar) elenir
+SERBEST = re.compile(r"^(public domain|pd|cc0|no restrictions)", re.I)
+ATIF = re.compile(r"^cc by \d", re.I)
+
+
+def getir(url):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=BASLIK), timeout=30).read()
+
+
+def sorgu(**p):
+    p |= {"action": "query", "format": "json", "prop": "imageinfo", "iiurlwidth": 1920,
+          "iiprop": "url|size|mime|extmetadata", "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|ImageDescription"}
+    sayfalar = json.loads(getir(API + "?" + urllib.parse.urlencode(p))).get("query", {}).get("pages", {})
+    for s in sorted(sayfalar.values(), key=lambda s: s.get("index", 0)):
+        if "imageinfo" not in s:
+            continue
+        i = s["imageinfo"][0]
+        m = {k: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", str(v["value"])))).strip() for k, v in i.get("extmetadata", {}).items()}
+        lisans = m.get("LicenseShortName", "")
+        yield {"dosya": s["title"], "en": i["width"], "boy": i["height"], "tur": i["mime"], "lisans": lisans,
+               "lisans_url": m.get("LicenseUrl", ""), "sahip": m.get("Artist", ""), "aciklama": m.get("ImageDescription", "")[:140],
+               "sayfa": i["descriptionurl"], "indir": i.get("thumburl", i["url"]),
+               "uygun": bool(SERBEST.match(lisans) or ATIF.match(lisans)), "atif_gerekli": not SERBEST.match(lisans)}
+
+
+def ara(soz):
+    for f in sorgu(generator="search", gsrsearch=f"{soz} filetype:bitmap", gsrnamespace=6, gsrlimit=40):
+        if f["uygun"] and f["en"] >= 1200:
+            print(f"{f['dosya']}\n   {f['en']}x{f['boy']}  {f['lisans']}  {f['sahip'][:60]}\n   {f['aciklama']}")
+
+
+def indir(dosya, video, ad):
+    f = next(sorgu(titles=dosya), None)
+    if not f or not f["uygun"]:
+        sys.exit(f"Kullanılamaz: {dosya} ({f['lisans'] if f else 'bulunamadı'})")
+    hedef = KOK / "public" / video / "foto" / (ad + (".png" if f["tur"] == "image/png" else ".jpg"))
+    hedef.parent.mkdir(parents=True, exist_ok=True)
+    hedef.write_bytes(getir(f["indir"]))
+    kayit = KOK / "videolar" / video / "fotograflar.json"
+    hepsi = json.loads(kayit.read_text()) if kayit.exists() else {}
+    hepsi[hedef.name] = {k: f[k] for k in ("dosya", "lisans", "lisans_url", "sahip", "atif_gerekli", "sayfa")}
+    kayit.write_text(json.dumps(hepsi, ensure_ascii=False, indent=1) + "\n")
+    print(hedef.relative_to(KOK), f["lisans"])
+
+
+if __name__ == "__main__":
+    {"ara": ara, "indir": indir}[sys.argv[1]](*sys.argv[2:])
