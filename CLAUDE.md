@@ -18,10 +18,11 @@ Türkçe finans YouTube kanalı. Etiketin ardındaki parayı basit dille anlatı
 
 ## Görünüm
 
-- Motion graphic, iOS arayüz videoları gibi: sade, bol boşluk, yumuşak yaylanma, sürekli köşeler.
+- Motion graphic, iOS arayüz videoları gibi: yumuşak yaylanma, sürekli köşeler.
 - Kurallar için `apple-design`, birden çok nesnenin sırası için `choreograph`, Remotion kodu için `remotion-best-practices`.
 - 1920x1080, 60 fps. Yazı tipi Inter.
 - Ekranda anlatılanın tekrarı değil, tek bir sayı ya da nesne olsun.
+- Kurum, bina, kişi adı geçince fotoğrafı kutu içinde gelsin (`FotoKutu`). Görüntü zengin olsun: 3B nesne, derinlik, hareket; boş duran sahne bırakma.
 - Grafikler sıfırdan başlar, oranlar gerçektir.
 
 ### Renk paleti (`video/src/ortak/tema.ts`)
@@ -45,4 +46,5 @@ Palet dışında renk kullanma.
 - `video/src/ortak/`: palet, yay hareketi, raf etiketi, iPhone, sayaç, ses bileşenleri.
 - `video/araclar/zamanla.mjs`: ses kaydını temizler, metne hizalar, `zaman.json` ve `altyazi.srt` üretir. Yazıya dökme için sesi ElevenLabs'e gönderir.
 - `video/araclar/efekt.py`: arayüz seslerini üretir. `kareler.mjs`: seçilen anların önizleme karesi.
+- `video/araclar/foto.py`: ticari kullanıma açık fotoğraf arar ve indirir (`video-fotografi` skill'i).
 - Kurulum: `cd video && npm install`.

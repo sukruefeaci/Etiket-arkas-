@@ -9,7 +9,10 @@ videolar/<video>/fotograflar.json içine yazılır.
 import html
 import json
 import re
+import subprocess
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -23,11 +26,18 @@ ATIF = re.compile(r"^cc by \d", re.I)
 
 
 def getir(url):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=BASLIK), timeout=30).read()
+    # Ortak adresten çıkıldığı için site bazen "çok istek" der; aralığı açarak bekle
+    for bekle in (3, 6, 12, 24, None):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=BASLIK), timeout=30).read()
+        except urllib.error.HTTPError as h:
+            if h.code != 429 or bekle is None:
+                sys.exit(f"Site yanıt vermedi ({h.code}), biraz sonra yeniden dene.")
+            time.sleep(bekle)
 
 
 def sorgu(**p):
-    p |= {"action": "query", "format": "json", "prop": "imageinfo", "iiurlwidth": 1920,
+    p |= {"action": "query", "format": "json", "prop": "imageinfo",
           "iiprop": "url|size|mime|extmetadata", "iiextmetadatafilter": "LicenseShortName|LicenseUrl|Artist|ImageDescription"}
     sayfalar = json.loads(getir(API + "?" + urllib.parse.urlencode(p))).get("query", {}).get("pages", {})
     for s in sorted(sayfalar.values(), key=lambda s: s.get("index", 0)):
@@ -38,7 +48,7 @@ def sorgu(**p):
         lisans = m.get("LicenseShortName", "")
         yield {"dosya": s["title"], "en": i["width"], "boy": i["height"], "tur": i["mime"], "lisans": lisans,
                "lisans_url": m.get("LicenseUrl", ""), "sahip": m.get("Artist", ""), "aciklama": m.get("ImageDescription", "")[:140],
-               "sayfa": i["descriptionurl"], "indir": i.get("thumburl", i["url"]),
+               "sayfa": i["descriptionurl"], "indir": i["url"],
                "uygun": bool(SERBEST.match(lisans) or ATIF.match(lisans)), "atif_gerekli": not SERBEST.match(lisans)}
 
 
@@ -52,9 +62,10 @@ def indir(dosya, video, ad):
     f = next(sorgu(titles=dosya), None)
     if not f or not f["uygun"]:
         sys.exit(f"Kullanılamaz: {dosya} ({f['lisans'] if f else 'bulunamadı'})")
-    hedef = KOK / "public" / video / "foto" / (ad + (".png" if f["tur"] == "image/png" else ".jpg"))
+    hedef = KOK / "public" / video / "foto" / f"{ad}.jpg"
     hedef.parent.mkdir(parents=True, exist_ok=True)
-    hedef.write_bytes(getir(f["indir"]))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "-", "-vf", "scale='min(2400,iw)':-2", "-q:v", "3", "-frames:v", "1", str(hedef)],
+                   input=getir(f["indir"]), check=True)
     kayit = KOK / "videolar" / video / "fotograflar.json"
     hepsi = json.loads(kayit.read_text()) if kayit.exists() else {}
     hepsi[hedef.name] = {k: f[k] for k in ("dosya", "lisans", "lisans_url", "sahip", "atif_gerekli", "sayfa")}

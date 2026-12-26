@@ -13,3 +13,7 @@ Kontrol tarihi: 26 Aralık 2026. Bilgiler arama sonuçlarındaki özetlerden al�
 - Rekorun tam rakamı kaynağa göre 5.535 ile 5.595 dolar arasında değişiyor.
 - Faiz sahnesindeki kaydırıcılar temsilî, ölçekli değil.
 - Fiyatı yayından önce yeniden kontrol et.
+- Fed faizi grafiği gerçek: 2026'da üst sınır %3,75, eylülde %4,00, aralıkta %4,25.
+- 20 külçelik yığının 7'si (%35) düşer. Son sahnede dönen 4 külçe ve inen faiz temsilîdir, tahmin değildir.
+- Bildirim kartlarındaki "Martta uçar!" gibi sözler uydurma örnektir, kimseden alıntı değil.
+- Fotoğrafların sahibi ve lisansı: `fotograflar.json`.
